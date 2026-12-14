@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+while read -r local_ref local_sha remote_ref remote_sha; do
+  test "$remote_ref" = refs/heads/main || continue
+  test "$(git rev-parse HEAD)" = "$local_sha"
+  git diff --quiet "$local_sha" -- README.md snapshot.json
+  bun run verify
+done

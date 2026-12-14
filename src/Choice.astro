@@ -1,0 +1,107 @@
+---
+import type { RelaySitesCopy } from './site'
+interface Props {
+  id: string
+  label: string
+  kind: 'models' | 'price' | 'compare'
+  t: RelaySitesCopy
+  items: { value: string; name: string; note?: string; modelId?: string; path?: string; image?: string }[]
+  initial?: number
+}
+const { id, label, items, t, kind, initial = 0 } = Astro.props
+const first = items[initial]
+---
+<div class="chooser" id={id} data-kind={kind} data-value={first.value} data-model-id={first.modelId}>
+  <button type="button" class="chooser-trigger" aria-haspopup="dialog" aria-expanded="false" aria-controls={id+'-popup'} aria-label={label + ' · ' + first.name}>
+    {kind==='models' && <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      {[2,11].flatMap(x=>[2,11].map(y=><rect x={x} y={y} rx="1.5" width="6" height="6"/>))}
+    </svg>}
+    {kind==='models' && <span class="narrow-choice"><strong>{first.name}</strong><small>{label} · {items.length}</small></span>}
+    <span class="chooser-value">{kind==='models' ? label : first.name + (first.note ? ' · '+first.note : '')}</span>
+    <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+  </button>
+  <dialog class="chooser-popup" id={id+'-popup'} aria-label={label}>
+    <div class="chooser-head">
+      <strong>{label}</strong>
+      <button type="button" aria-label={t.close} data-dismiss><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6"><path d="m4 4 10 10M4 14 14 4"/></svg></button>
+    </div>
+    <div class="chooser-search">
+      <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
+      <input type="text" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls={id+'-items'}
+        aria-label={t.search} placeholder={t.search} autocomplete="off" spellcheck="false" maxlength="80" />
+    </div>
+    <div role="listbox" class="chooser-items" id={id+'-items'} aria-label={label}>
+      {items.map((item,i) =>
+        <button role="option" aria-selected={i===initial ? 'true' : 'false'} tabindex="-1" type="button" id={id+'-item-'+i}
+          data-value={item.value} data-model-id={item.modelId} data-destination={item.path} data-name={item.name} data-note={item.note}>
+          {kind === 'compare' && <b aria-hidden="true" class="portrait">{Array.from(item.name)[0]}
+            {item.image && <img loading="lazy" width="23" height="23" alt="" src={item.image} referrerpolicy="no-referrer" />}
+          </b>}
+          <span>{item.name}</span>
+          {item.note && <small>{item.note}</small>}
+          <svg width="17" height="17" aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 4 4 8-8"/></svg>
+        </button>)}
+    </div>
+    <p role="status" hidden>{t.empty}</p>
+  </dialog>
+</div>
+<style>
+  .chooser { min-width: 0; }
+  .narrow-choice { display:none; }
+  .chooser button { margin: 0; display: flex; color: inherit; background: none; align-items: center; text-align: start; border: 0; gap: 9px; }
+  .chooser svg { flex-shrink: 0; }
+  .chooser .chooser-trigger {
+    width: 100%; background: var(--surface); color: var(--ink); padding: 12px 14px;
+    border-radius: var(--control-radius); border: 1px solid var(--line-strong); min-height: 46px;
+    font-size: 15px; justify-content: space-between;
+  }
+  .chooser-value { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .chooser[data-kind=models] .chooser-trigger { font-size: 14px; padding: 9px 15px; min-height: 40px; }
+  .chooser .chooser-trigger:hover,.chooser .chooser-trigger[aria-expanded=true] { border-color: var(--accent); color: var(--accent); }
+  .chooser .chooser-trigger[aria-expanded=true] > svg:last-child { transform: rotate(180deg); }
+  .chooser.is-current .chooser-trigger { background: var(--action); color: var(--action-text); border-color: var(--action); }
+  .chooser-popup {
+    --width: min(372px, calc(100vw - 24px)); position: fixed; margin: 0; inset: auto; padding: 10px; width: var(--width);
+    background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 16px; font: 14px var(--sans);
+    box-shadow: 0 18px 70px #17142428, 0 3px 10px #151e3112; z-index: 50; overflow: hidden; max-height: min(486px,88dvh);
+  }
+  .chooser-popup[open] { display: flex; flex-direction: column; gap: 9px; }
+  .chooser-popup::backdrop { background: #06112615; }
+  .chooser-head { display: flex; justify-content: space-between; align-items: center; padding-inline: 6px 1px; }
+  .chooser-head strong { font-size: 15px; }
+  .chooser-head button { padding: 6px; border-radius: 7px; }
+  .chooser-head button:hover { background: var(--tint); }
+  .chooser-search { background: var(--paper); display: flex; align-items: center; gap: 8px; padding: 0 12px;
+    border: 1px solid var(--line); border-radius: 9px; color: var(--muted); }
+  .chooser-search:focus-within { border-color: var(--accent); }
+  .chooser-search input { min-width: 0; border: 0; outline: none; background: transparent; padding: 11px 0; color: var(--ink); width: 100%; }
+  .chooser-search input::placeholder { color: var(--muted); }
+  .chooser-popup p { color: var(--muted); text-align: center; padding: 16px; }
+  .chooser-items { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding-right: 3px; }
+  .chooser-items button { border-radius: 8px; padding: 11px 9px; width: 100%; min-height: 41px; flex-wrap: nowrap; }
+  .chooser-items button span { overflow-wrap: anywhere; }
+  .chooser-items button small { font-size: 12px; color: var(--muted); margin-left: auto; overflow-wrap: anywhere; max-width: 47%; }
+  .chooser-items button svg { opacity: 0; }
+  .portrait { flex:none; background:var(--tint); color:var(--accent); border-radius:5px; position:relative; display:grid; place-items:center; width:23px; height:23px; overflow:hidden; }
+  .portrait img { position:absolute; inset:0; object-fit:contain; background:white; }
+  .chooser-items button[data-active] { background: var(--hover); }
+  .chooser-items button[aria-selected=true] { color: var(--accent); background: var(--tint); }
+  .chooser-items button[aria-selected=true] svg { opacity: 1; }
+  .chooser-items button:disabled { opacity: .38; cursor: not-allowed; }
+  @media (max-width:650px) {
+    .chooser[data-kind=models] .chooser-value { display:none; }
+    .chooser[data-kind=models] .narrow-choice { display:flex; align-items:center; min-width:0; flex:1; justify-content:space-between; gap:8px; }
+    .narrow-choice strong { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:15px; }
+    .narrow-choice small { color:var(--muted); font-size:12px; text-align:right; }
+    .chooser[data-kind=models] .chooser-trigger { color:var(--ink); background:var(--surface); border-color:var(--line-strong); }
+    .chooser[data-kind=models] .chooser-trigger svg { color:var(--accent); }
+  }
+  @media(max-width:650px) {
+    .chooser-popup { --width: 100%; inset: auto 0 0; margin: 0; max-width: 100vw; padding: 13px 14px max(18px,env(safe-area-inset-bottom)); border-radius: 22px 22px 0 0; }
+    .chooser-popup::backdrop { background: #09142766; }
+    .chooser-search input { font-size: 16px; }
+    .chooser-items button { min-height: 47px; }
+    .chooser .chooser-trigger { font-size: 13px; padding: 9px; min-height: 42px; }
+    .chooser[data-kind=models] .chooser-trigger { padding: 10px 14px; font-size: 13px; min-height: 44px; }
+  }
+</style>

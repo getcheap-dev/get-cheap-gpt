@@ -1,0 +1,60 @@
+---
+import type { RelaySitesCopy } from '../site'
+import { boards, pct, type Board } from '../data'
+interface Props { t: RelaySitesCopy; detail?: Board }
+const { t, detail } = Astro.props
+const metrics = ['availability','stability','rank','samples'] as const
+---
+<section class="secondary">
+  <h2>{t.week}</h2>
+  {(detail ? [detail] : boards).map(board =>
+    <div data-extra={board.id} class="history-panel">
+      <div class="metric-tabs" role="group" aria-label={t.week} hidden>
+        {metrics.map(metric => <button type="button" data-metric={metric}>{t[metric]}</button>)}
+      </div>
+      <div class="history">
+        <table aria-label={board.name + ' · '+ t.week}>
+          <thead><tr><th scope="col">{board.name}</th>
+            {board.rows[0].history.map(day => <th scope="col"><time datetime={day.date}>{day.date.slice(5)}</time></th>)}
+          </tr></thead>
+          <tbody>
+            {board.rows.map(({ row, history }) =>
+              <tr><th scope="row">{row.station_name}<small>{row.group_name}</small></th>
+                {history.map(day => <td>
+                  {metrics.map(metric => {
+                    const bps = metric==='availability' ? day.row?.availability_bps : metric==='stability' ? day.row?.stability_bps : null
+                    const value = metric==='rank' ? (day.row?.rank_published ? '#' + day.row.rank_published : '—')
+                      : metric==='samples' ? day.row?.sample_size ?? '—' : pct(bps)
+                    return <div data-reading={metric} title={t[metric]+' · '+day.date}>
+                      <span>{t[metric]}</span>{value}
+                      {bps != null && <i aria-hidden="true" style={`--value:${bps / 100}%`}></i>}
+                    </div>
+                  })}
+                </td>)}
+              </tr>)}
+          </tbody>
+        </table>
+      </div>
+    </div>)}
+  <p class="note">{t.compatibility}</p>
+</section>
+<style>
+  .metric-tabs { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px; }
+  .metric-tabs button { border-radius:7px; background:var(--surface); color:var(--muted); border:1px solid var(--line); font-size:14px; padding:8px 15px; }
+  button[aria-pressed=true] { background:var(--tint); color:var(--accent); border-color:#376761; }
+  .history { background:var(--surface); overflow-x:auto; border:1px solid var(--line); border-radius:var(--corners); }
+  table { border-collapse:collapse; width:100%; font:14px var(--mono); text-align:center; }
+  th,td { padding:16px; min-width:107px; }
+  th { background:var(--surface); }
+  thead th { color:var(--muted); font-size:13px; background:#142338; }
+  th:first-child { position:sticky; left:0; width:22%; max-width:170px; overflow-wrap:anywhere; text-align:left; font-family:var(--sans); }
+  tbody tr { border-top:1px solid var(--line); }
+  td div { margin-block:4px; }
+  small,td span { display:block; color:var(--muted); font:12px var(--sans); }
+  .metric-tabs:not([hidden]) + .history td span { display:none; }
+  small { margin-top:4px; }
+  td i { display:block; background:linear-gradient(to right,var(--accent) var(--value),#304259 var(--value)); height:3px; border-radius:4px; margin:7px auto 0; width:min(90px,100%); }
+  [data-reading="stability"] i { --accent:#b2afff; }
+  .note { margin-top:12px; }
+  @media(max-width:640px) { th,td { padding:11px; min-width:91px; } th:first-child { min-width:110px; } }
+</style>

@@ -1,0 +1,5241 @@
+{
+  "format": 1,
+  "site": "gpt",
+  "brand": "Get Cheap GPT",
+  "origin": "https://getcheapgpt.dev",
+  "date": "2026-12-14",
+  "version": "public-0890b697410a5af20a09cbecfb2d11952b8e8bba3a8427d3803c76b83b2c0378",
+  "archive": "https://folkbench.com/data/v1/daily/2026-12-14.json",
+  "readme": "# Get Cheap GPT · GPT / Codex 中转站测评与历史排名\n\n2026-12-14 · [getcheapgpt.dev](https://getcheapgpt.dev/)\n\n[模型能力详解](https://getcheapgpt.dev/models/) · [官方订阅价](https://getcheapgpt.dev/official-prices/)\n\n## [GPT-6.3 Astra](https://getcheapgpt.dev/models/gpt-6-3-astra/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|\n| 1 | Modelflare · openai-first-topup | 98.96% | 96.43% | 192 | CNY 0.7968 / 3.984 |\n| 2 | AiCode · 018 OpenAI 不降智 | 100.00% | 84.81% | 48 | CNY 1.44 / 7.2 |\n| 3 | Tokex · Codex Pro | 100.00% | 81.30% | 48 | CNY 4.624 / 21.76 |\n\n## [GPT-6.2 Sol](https://getcheapgpt.dev/models/gpt-6-2-sol/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|\n| 1 | Modelflare · openai-first-topup | 98.33% | 95.80% | 180 | CNY 0.1992 / 0.996 |\n| 2 | 智流 FluxLane · GPT-MAX｜满血专线 | 100.00% | 84.81% | 48 | CNY 0.38 / 1.9 |\n| 3 | AiCode · 018 OpenAI 不降智 | 100.00% | 84.71% | 47 | CNY 0.36 / 1.8 |\n\n## [GPT-6.2 Astra](https://getcheapgpt.dev/models/gpt-6-2-astra/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|\n| 1 | Modelflare · openai-first-topup | 97.16% | 94.54% | 176 | CNY 0.7968 / 3.984 |\n| 2 | AiCode · 018 OpenAI 不降智 | 100.00% | 89.26% | 48 | CNY 1.44 / 7.2 |\n| 3 | 智流 FluxLane · GPT-MAX｜满血专线 | 100.00% | 75.26% | 48 | CNY 1.52 / 7.6 |\n\n## [GPT-6.1 Terra](https://getcheapgpt.dev/models/gpt-6-1-terra/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|\n| 1 | Modelflare · openai-enterprise | 100.00% | 97.38% | 138 | CNY 3.32 / 16.6 |\n| 2 | CheapAI · gpt-跌破底价 | 79.17% | 50.47% | 48 | CNY 0.06 / 0.3 |\n| 3 | AiCode · 018 OpenAI 不降智 | 100.00% | 86.56% | 47 | CNY 0.18 / 0.9 |\n\n## [GPT-6.1 Sol](https://getcheapgpt.dev/models/gpt-6-1-sol/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|\n| 1 | Modelflare · openai-first-topup | 98.71% | 95.64% | 155 | CNY 0.1992 / 0.996 |\n| 2 | Zashmodel · gpt-prime | 91.67% | 69.73% | 48 | — |\n| 3 | CheapAI · gpt-跌破底价 | 89.58% | 74.48% | 48 | CNY 0.12 / 0.6 |\n\n## [GPT-5.6 Terra](https://getcheapgpt.dev/models/gpt-5-6-terra/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|\n| 1 | Modelflare · openai-first-topup | 98.94% | 96.37% | 188 | CNY 0.1992 / 1.1952 |\n| 2 | 智流 FluxLane · GPT-MAX｜满血专线 | 87.50% | 68.57% | 48 | CNY 0.38 / 2.28 |\n| 3 | wuxiankeneng · 0.09不降质分组 | 100.00% | — | 7 | CNY 0.18 / 1.08 |\n\n模型实测不代表 Codex 客户端的所有功能都可用。\n\n数据来自 Folkbench。原榜可能含合作档位和运营加分，部分外链含返佣。\n\n[Folkbench](https://folkbench.com/) · [2026-12-14 · JSON](https://folkbench.com/data/v1/daily/2026-12-14.json) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · `public-0890b697410a5af20a09cbecfb2d11952b8e8bba3a8427d3803c76b83b2c0378`\n",
+  "copy": {
+    "subscriptions": "官方订阅价",
+    "catalog": "模型能力详解",
+    "planTitle": "订阅套餐与地区价格对比",
+    "planDescription": "按地区、订阅周期和购买渠道，比较 {names} 个人套餐的原币标价、人民币和美元折算价与美国基准。",
+    "catalogTitle": "模型规格、能力与公开基准",
+    "catalogDescription": "比较 {names} 的上下文、推理档位、工具调用和公开 Benchmark，查看同系列成绩、官方 API 价格和实测线路。",
+    "all": "全部",
+    "searchPlans": "搜索套餐、地区或币种",
+    "region": "地区",
+    "store": "渠道",
+    "direct": "官网直购",
+    "lowest": "样本最低价",
+    "reference": "美国基准价",
+    "regions": "地区数",
+    "localPrice": "当地标价",
+    "estimateLabel": "估算",
+    "offers": "各地区报价",
+    "regionalNote": "公开价格样本，结账金额以当地渠道为准。Google Play 为推测报价，仅在单选该渠道时显示，不计入最低价。",
+    "searchCatalog": "搜索模型或厂商",
+    "yes": "支持",
+    "manufacturer": "厂商公布的测试结果",
+    "siblings": "同系列对照",
+    "perTokenPrice": "每百万 Token 官方价格",
+    "capabilityPrice": "公开基准与 API 价格",
+    "astraIntro": "2026 年 12 月 11 日，OpenAI 推出 GPT‑6.3 Astra，重点面向代码迁移、界面设计和复杂的专业任务。标准推理提供五种档位。需要更长执行时间的任务可以使用持续推理模式，该模式不同时指定固定推理档位。",
+    "billedApart": "订阅套餐与 API 用量分开计费。",
+    "search": "搜索型号或站点",
+    "empty": "没有匹配项",
+    "close": "关闭",
+    "copyGroup": "复制群号",
+    "compareTool": "站点对比",
+    "calculator": "费用计算",
+    "measurements": "实测样本",
+    "updated": "已更新",
+    "picks": "推荐线路",
+    "trend": "可用率走势",
+    "stations": "中转站",
+    "latency": "首字延迟",
+    "session": "会话成本",
+    "officialRatio": "官方价比例",
+    "safety": "数据安全",
+    "level": "{n} 级",
+    "more": "更多型号",
+    "reading": "精选阅读",
+    "modelTitle": "中转站测评与报价",
+    "modelDescription": "对比 {model} 的中转站，查看各分组可用率、首字延迟、数据安全等级、输入输出报价与实测样本。",
+    "details": "查看实测详情",
+    "gptTitle": "GPT / Codex 中转站测评与历史排名",
+    "gptDescription": "对比 GPT 和 Codex 相关型号的中转站分组、可用率、样本和报价，查看近七日实测记录。",
+    "gptHeading": "GPT / Codex 中转站测评",
+    "week": "近七日记录",
+    "compatibility": "模型实测不代表 Codex 客户端的所有功能都可用。",
+    "rank": "发布名次",
+    "aiTitle": "AI 中转站推荐，按模型选线路",
+    "aiDescription": "按模型查看 AI 中转站列表，比较每个分组的可用率、首字延迟、数据安全和会话成本。筛选推荐线路，按自己的 Token 用量估算费用。",
+    "aiHeading": "哪家中转站适合你？",
+    "preference": "选择偏好",
+    "default": "综合推荐",
+    "available": "高可用率",
+    "stable": "稳定优先",
+    "fast": "低延迟",
+    "budget": "低成本",
+    "security": "数据安全等级",
+    "visit": "访问官网",
+    "claudeTitle": "Claude 中转站测评与 API 线路对比",
+    "claudeDescription": "按 Claude 型号并排比较两家中转站的实测分组、可用率、稳定性、数据安全、探针记录和 API 费用。",
+    "claudeHeading": "同一款 Claude，哪家中转站更稳？",
+    "agreement": "探针一致题数",
+    "probeLimit": "单次探针结果无法证明模型被替换。",
+    "costTitle": "AI API 价格对比与 Token 费用计算器",
+    "costDescription": "按模型和币种比较中转站的输入与输出单价，按你的 Token 用量估算各分组费用。",
+    "costHeading": "AI API 比价计算器",
+    "input": "输入 Token 数",
+    "output": "输出 Token 数",
+    "estimate": "预估费用",
+    "minimum": "最低估价",
+    "reset": "重置用量",
+    "invalid": "请填写 0 到 10 亿之间的整数。",
+    "notice": "仅估算输入和输出，未计缓存折扣与额外费用。",
+    "model": "选择模型",
+    "modelName": "型号",
+    "stationCount": "中转站数",
+    "inputRate": "输入单价",
+    "outputRate": "输出单价",
+    "station": "中转站",
+    "quotes": "输入 / 输出",
+    "availability": "可用率",
+    "stability": "稳定性",
+    "samples": "样本数",
+    "perMillion": "每百万 Token",
+    "archive": "历史快照",
+    "disclosure": "数据来自 Folkbench。原榜可能含合作档位和运营加分，部分外链含返佣。",
+    "languages": "切换语言",
+    "missing": "找不到此页",
+    "back": "返回首页",
+    "vendorJoin": "站长入驻",
+    "telegram": "Telegram 群",
+    "qq": "QQ 群",
+    "qqCopied": "已复制群号"
+  },
+  "boards": [
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "generatedAt": "2026-12-14T19:57:54.779Z",
+      "details": "https://getcheapgpt.dev/models/gpt-6-3-astra/",
+      "rows": [
+        {
+          "rank": 1,
+          "availability": "99.0%",
+          "security": 4,
+          "cost": 1.75296,
+          "price": {
+            "currency": "CNY",
+            "input": 0.7968,
+            "output": 3.984
+          },
+          "row": {
+            "station_slug": "modelflare",
+            "station_name": "Modelflare",
+            "group_name": "openai-first-topup",
+            "availability_bps": 9896,
+            "stability_bps": 9643,
+            "sample_size": 192,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "M",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "1.28 s",
+            "ratio": 1.5,
+            "session": "¥1.75",
+            "input": "¥0.80",
+            "output": "¥3.98",
+            "avatarPath": "/media/station-avatars/merchant-a3165bb8-847/v1-46ca56a1fc03f8495b1693b6e9a1b0ea2281aa052765d1cf6eb05ac60b66a76f.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9724,
+                "stability_bps": 9471,
+                "sample_size": 181,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9848,
+                "stability_bps": 9543,
+                "sample_size": 132,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9896,
+                "stability_bps": 9648,
+                "sample_size": 192,
+                "rank_published": 1
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "availability": "100%",
+          "security": 2,
+          "cost": 3.168,
+          "price": {
+            "currency": "CNY",
+            "input": 1.44,
+            "output": 7.2
+          },
+          "row": {
+            "station_slug": "aicode",
+            "station_name": "AiCode",
+            "group_name": "018 OpenAI 不降智",
+            "availability_bps": 10000,
+            "stability_bps": 8481,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "A",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "4.43 s",
+            "ratio": 2.7,
+            "session": "¥3.17",
+            "input": "¥1.44",
+            "output": "¥7.20",
+            "avatarPath": "/media/station-avatars/merchant-2b1bbef9-885/v1-beab94b9eab4c6af7182a5aa142afe3fa52a58210e182ab5ff62be59030dcfb7.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8481,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8481,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "availability": "100%",
+          "security": 0,
+          "cost": 10.1184,
+          "price": {
+            "currency": "CNY",
+            "input": 4.624,
+            "output": 21.76
+          },
+          "row": {
+            "station_slug": "tokex",
+            "station_name": "Tokex",
+            "group_name": "Codex Pro",
+            "availability_bps": 10000,
+            "stability_bps": 8130,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "T",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "7.13 s",
+            "ratio": 8.6,
+            "session": "¥10.1",
+            "input": "¥4.62",
+            "output": "¥21.76",
+            "avatarPath": "/media/station-avatars/merchant-11826f90-e5c/v1-1523c56a65e56740a0a60ecf89da2894564c0db35d8fa06d5914ffb3cca6fb76.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8930,
+                "sample_size": 42,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8130,
+                "sample_size": 48,
+                "rank_published": 3
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "availability": "100%",
+          "security": 0,
+          "cost": 2.992,
+          "price": {
+            "currency": "CNY",
+            "input": 1.36,
+            "output": 6.8
+          },
+          "row": {
+            "station_slug": "myapi-ai",
+            "station_name": "墨云 API",
+            "group_name": "codex",
+            "availability_bps": 10000,
+            "stability_bps": 8609,
+            "sample_size": 21,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "墨A",
+            "windows": [
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "4.80 s",
+            "ratio": 2.5,
+            "session": "¥2.99",
+            "input": "¥1.36",
+            "output": "¥6.80",
+            "avatarPath": "/media/station-avatars/merchant-793525ab-6e0/v1-9b80c56d3a766dcbc84ebbfb59f67472322b21962955819e19fc7da8179e4893.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": null
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 6,
+                "rank_published": null
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "availability": "96.7%",
+          "security": 0,
+          "cost": 0.594,
+          "price": {
+            "currency": "CNY",
+            "input": 0.27,
+            "output": 1.35
+          },
+          "row": {
+            "station_slug": "milorouter",
+            "station_name": "MiloRouter",
+            "group_name": "6.3astra超低价",
+            "availability_bps": 9667,
+            "stability_bps": 6825,
+            "sample_size": 30,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "M",
+            "windows": [
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "12.09 s",
+            "ratio": 0.5,
+            "session": "¥0.59",
+            "input": "¥0.27",
+            "output": "¥1.35",
+            "avatarPath": "/media/station-avatars/merchant-ccc1da3a-4bc/v1-b3096bb7c5aeeebb09f7758732481c1fc887a5a360d3c6b104e4f05dc0983492.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": null
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9333,
+                "stability_bps": null,
+                "sample_size": 15,
+                "rank_published": 5
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "availability": "93.8%",
+          "security": 0,
+          "cost": 2.64,
+          "price": {
+            "currency": "CNY",
+            "input": 1.2,
+            "output": 6
+          },
+          "row": {
+            "station_slug": "soulrouter",
+            "station_name": "SoulRouter",
+            "group_name": "GPT特惠分组",
+            "availability_bps": 9375,
+            "stability_bps": 6568,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "S",
+            "windows": [
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "15.75 s",
+            "ratio": 2.2,
+            "session": "¥2.64",
+            "input": "¥1.20",
+            "output": "¥6",
+            "avatarPath": "/media/station-avatars/merchant-0bc2217a-edd/v1-02f5c040759e4aec223a7a3fb7570d01a8f261fd228780eff9b6bfefc51dd941.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 14,
+                "rank_published": null
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 8936,
+                "stability_bps": 5872,
+                "sample_size": 47,
+                "rank_published": 6
+              }
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "availability": "91.2%",
+          "security": 0,
+          "cost": 3.5199999999999996,
+          "price": {
+            "currency": "CNY",
+            "input": 1.5999999999999999,
+            "output": 8.000000000000002
+          },
+          "row": {
+            "station_slug": "cheaprouter",
+            "station_name": "CheapRouter",
+            "group_name": "Codex稳定分组-不降智",
+            "availability_bps": 9118,
+            "stability_bps": 6310,
+            "sample_size": 34,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "C",
+            "windows": [
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "down",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "13.08 s",
+            "ratio": 3,
+            "session": "¥3.52",
+            "input": "¥1.60",
+            "output": "¥8.00",
+            "avatarPath": "/media/station-avatars/merchant-c6950360-c8d/v1-73706f7ebb69b1b433b0babf2dce10dd2ed39b9a486f70c7375ce0722f42e487.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": null
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 8421,
+                "stability_bps": null,
+                "sample_size": 19,
+                "rank_published": 4
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "availability": "100%",
+          "security": 0,
+          "cost": 2.112,
+          "price": {
+            "currency": "CNY",
+            "input": 0.96,
+            "output": 4.8
+          },
+          "row": {
+            "station_slug": "totoapi",
+            "station_name": "ToToAPI",
+            "group_name": "企业组（不降智缓存95左右｜免费Fast）",
+            "availability_bps": 10000,
+            "stability_bps": null,
+            "sample_size": 7,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "T",
+            "windows": [
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "2.15 s",
+            "ratio": 1.8,
+            "session": "¥2.11",
+            "input": "¥0.96",
+            "output": "¥4.80",
+            "avatarPath": "/media/station-avatars/merchant-582a5c57-6a6/v1-d8a444590bdd2134496a2cd17720ff61baef150c3a5b8936dd251347f5ba17d1.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": null
+            },
+            {
+              "date": "2026-12-14",
+              "row": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "generatedAt": "2026-12-14T19:57:54.791Z",
+      "details": "https://getcheapgpt.dev/models/gpt-6-2-sol/",
+      "rows": [
+        {
+          "rank": 1,
+          "availability": "98.3%",
+          "security": 4,
+          "cost": 0.43824,
+          "price": {
+            "currency": "CNY",
+            "input": 0.1992,
+            "output": 0.996
+          },
+          "row": {
+            "station_slug": "modelflare",
+            "station_name": "Modelflare",
+            "group_name": "openai-first-topup",
+            "availability_bps": 9833,
+            "stability_bps": 9580,
+            "sample_size": 180,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "M",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "1.08 s",
+            "ratio": 1.5,
+            "session": "¥0.44",
+            "input": "¥0.20",
+            "output": "¥1.00",
+            "avatarPath": "/media/station-avatars/merchant-a3165bb8-847/v1-46ca56a1fc03f8495b1693b6e9a1b0ea2281aa052765d1cf6eb05ac60b66a76f.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9742,
+                "stability_bps": 9491,
+                "sample_size": 194,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9846,
+                "stability_bps": 9601,
+                "sample_size": 195,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9864,
+                "stability_bps": 9579,
+                "sample_size": 147,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9763,
+                "stability_bps": 9493,
+                "sample_size": 169,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9829,
+                "stability_bps": 9485,
+                "sample_size": 117,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9798,
+                "stability_bps": 9547,
+                "sample_size": 198,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9833,
+                "stability_bps": 9580,
+                "sample_size": 180,
+                "rank_published": 1
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "availability": "100%",
+          "security": 2,
+          "cost": 0.836,
+          "price": {
+            "currency": "CNY",
+            "input": 0.38,
+            "output": 1.9
+          },
+          "row": {
+            "station_slug": "fluxlane",
+            "station_name": "智流 FluxLane",
+            "group_name": "GPT-MAX｜满血专线",
+            "availability_bps": 10000,
+            "stability_bps": 8481,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "智F",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "4.80 s",
+            "ratio": 2.8,
+            "session": "¥0.84",
+            "input": "¥0.38",
+            "output": "¥1.90",
+            "avatarPath": "/media/station-avatars/merchant-7281389a-354/v1-1fa1ba869c162c9ffe988bda6839437268f00a0b657e20c7a5c529258ba93cb3.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 5,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8413,
+                "sample_size": 43,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9333,
+                "stability_bps": 7269,
+                "sample_size": 45,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 8237,
+                "sample_size": 48,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 8316,
+                "sample_size": 48,
+                "rank_published": 5
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "availability": "100%",
+          "security": 2,
+          "cost": 0.792,
+          "price": {
+            "currency": "CNY",
+            "input": 0.36,
+            "output": 1.8
+          },
+          "row": {
+            "station_slug": "aicode",
+            "station_name": "AiCode",
+            "group_name": "018 OpenAI 不降智",
+            "availability_bps": 10000,
+            "stability_bps": 8471,
+            "sample_size": 47,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "A",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "3.74 s",
+            "ratio": 2.7,
+            "session": "¥0.79",
+            "input": "¥0.36",
+            "output": "¥1.80",
+            "avatarPath": "/media/station-avatars/merchant-2b1bbef9-885/v1-beab94b9eab4c6af7182a5aa142afe3fa52a58210e182ab5ff62be59030dcfb7.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8523,
+                "sample_size": 46,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 8190,
+                "sample_size": 45,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8449,
+                "sample_size": 45,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8449,
+                "sample_size": 45,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9787,
+                "stability_bps": 8275,
+                "sample_size": 47,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8713,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8481,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "availability": "100%",
+          "security": 0,
+          "cost": 2.992,
+          "price": {
+            "currency": "CNY",
+            "input": 1.36,
+            "output": 6.8
+          },
+          "row": {
+            "station_slug": "tokex",
+            "station_name": "Tokex",
+            "group_name": "Codex Pro",
+            "availability_bps": 10000,
+            "stability_bps": 8076,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "T",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "7.43 s",
+            "ratio": 10.1,
+            "session": "¥2.99",
+            "input": "¥1.36",
+            "output": "¥6.80",
+            "avatarPath": "/media/station-avatars/merchant-11826f90-e5c/v1-1523c56a65e56740a0a60ecf89da2894564c0db35d8fa06d5914ffb3cca6fb76.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9714,
+                "stability_bps": 8533,
+                "sample_size": 35,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8940,
+                "sample_size": 45,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8874,
+                "sample_size": 46,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8900,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8914,
+                "sample_size": 47,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8894,
+                "sample_size": 48,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8066,
+                "sample_size": 47,
+                "rank_published": 4
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "availability": "100%",
+          "security": 0,
+          "cost": null,
+          "price": null,
+          "row": {
+            "station_slug": "dunduntoken",
+            "station_name": "吨吨DunDunToken",
+            "group_name": "GPT-不降智",
+            "availability_bps": 10000,
+            "stability_bps": 8801,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "吨",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "3.85 s",
+            "ratio": null,
+            "session": "—",
+            "input": "—",
+            "output": "—",
+            "avatarPath": "/media/station-avatars/merchant-61ababe3-ea3/v1-dc3c41280582814557a87f07af5c622439f1a8e8dc6dc906360c0b43461ba0d1.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9545,
+                "stability_bps": 6309,
+                "sample_size": 22,
+                "rank_published": 17
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 8621,
+                "sample_size": 45,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8782,
+                "sample_size": 46,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8426,
+                "sample_size": 43,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9783,
+                "stability_bps": 8365,
+                "sample_size": 46,
+                "rank_published": 9
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 8735,
+                "sample_size": 48,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8774,
+                "sample_size": 47,
+                "rank_published": 8
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "availability": "100%",
+          "security": 0,
+          "cost": 0.8799999999999999,
+          "price": {
+            "currency": "CNY",
+            "input": 0.39999999999999997,
+            "output": 2.0000000000000004
+          },
+          "row": {
+            "station_slug": "cheaprouter",
+            "station_name": "CheapRouter",
+            "group_name": "Codex稳定分组-不降智",
+            "availability_bps": 10000,
+            "stability_bps": 8481,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "C",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "4.78 s",
+            "ratio": 3,
+            "session": "¥0.88",
+            "input": "¥0.40",
+            "output": "¥2.00",
+            "avatarPath": "/media/station-avatars/merchant-c6950360-c8d/v1-73706f7ebb69b1b433b0babf2dce10dd2ed39b9a486f70c7375ce0722f42e487.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 6,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9348,
+                "stability_bps": 6708,
+                "sample_size": 46,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9773,
+                "stability_bps": 8173,
+                "sample_size": 44,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8723,
+                "sample_size": 47,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 7908,
+                "sample_size": 48,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8471,
+                "sample_size": 47,
+                "rank_published": 10
+              }
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "availability": "100%",
+          "security": 0,
+          "cost": 0.22,
+          "price": {
+            "currency": "CNY",
+            "input": 0.1,
+            "output": 0.5
+          },
+          "row": {
+            "station_slug": "poxiao",
+            "station_name": "破晓",
+            "group_name": "【限时】Codex 双十一 不降智",
+            "availability_bps": 10000,
+            "stability_bps": 7465,
+            "sample_size": 47,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "破",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "10.36 s",
+            "ratio": 0.7,
+            "session": "¥0.22",
+            "input": "¥0.10",
+            "output": "¥0.50",
+            "avatarPath": "/media/station-avatars/merchant-4cf2b788-920/v1-6dbbed2f2808ed993a969cbf005f886330415b0180e75988318fd52ab24c7f28.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9565,
+                "stability_bps": 6821,
+                "sample_size": 46,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 8000,
+                "stability_bps": 5297,
+                "sample_size": 45,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 6739,
+                "stability_bps": 4200,
+                "sample_size": 46,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 8864,
+                "stability_bps": 6533,
+                "sample_size": 44,
+                "rank_published": 13
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9783,
+                "stability_bps": 8207,
+                "sample_size": 46,
+                "rank_published": 13
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8130,
+                "sample_size": 48,
+                "rank_published": 13
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8260,
+                "sample_size": 48,
+                "rank_published": 13
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "availability": "95.8%",
+          "security": 0,
+          "cost": null,
+          "price": null,
+          "row": {
+            "station_slug": "fuelapi",
+            "station_name": "FuelApi",
+            "group_name": "GPT-Pro正价",
+            "availability_bps": 9583,
+            "stability_bps": 8022,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "F",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "2.74 s",
+            "ratio": null,
+            "session": "—",
+            "input": "—",
+            "output": "—",
+            "avatarPath": "/media/station-avatars/merchant-d5b70990-ea9/v1-b81b40a57fe89b1c348f0a697238a36740b1f0e04bcf09f75eb0cc54d6f30656.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8460,
+                "sample_size": 46,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 7512,
+                "sample_size": 44,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9556,
+                "stability_bps": 7818,
+                "sample_size": 45,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 8497,
+                "sample_size": 45,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 8190,
+                "sample_size": 45,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9375,
+                "stability_bps": 7822,
+                "sample_size": 48,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9787,
+                "stability_bps": 8222,
+                "sample_size": 47,
+                "rank_published": 7
+              }
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "availability": "100%",
+          "security": 0,
+          "cost": 0.748,
+          "price": {
+            "currency": "CNY",
+            "input": 0.34,
+            "output": 1.7
+          },
+          "row": {
+            "station_slug": "myapi-ai",
+            "station_name": "墨云 API",
+            "group_name": "codex",
+            "availability_bps": 10000,
+            "stability_bps": 7582,
+            "sample_size": 21,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "墨A",
+            "windows": [
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "7.21 s",
+            "ratio": 2.5,
+            "session": "¥0.75",
+            "input": "¥0.34",
+            "output": "¥1.70",
+            "avatarPath": "/media/station-avatars/merchant-793525ab-6e0/v1-9b80c56d3a766dcbc84ebbfb59f67472322b21962955819e19fc7da8179e4893.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": null
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 6,
+                "rank_published": null
+              }
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "availability": "100%",
+          "security": 0,
+          "cost": 0.7425,
+          "price": {
+            "currency": "CNY",
+            "input": 0.3375,
+            "output": 1.6875
+          },
+          "row": {
+            "station_slug": "milorouter",
+            "station_name": "MiloRouter",
+            "group_name": "Codex-GPT-不降智",
+            "availability_bps": 10000,
+            "stability_bps": null,
+            "sample_size": 19,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "M",
+            "windows": [
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown"
+            ],
+            "latency": "5.26 s",
+            "ratio": 2.5,
+            "session": "¥0.74",
+            "input": "¥0.34",
+            "output": "¥1.69",
+            "avatarPath": "/media/station-avatars/merchant-ccc1da3a-4bc/v1-b3096bb7c5aeeebb09f7758732481c1fc887a5a360d3c6b104e4f05dc0983492.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9111,
+                "stability_bps": 6281,
+                "sample_size": 45,
+                "rank_published": 15
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 7539,
+                "sample_size": 44,
+                "rank_published": 16
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9333,
+                "stability_bps": 7052,
+                "sample_size": 45,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 6852,
+                "sample_size": 45,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9556,
+                "stability_bps": 6855,
+                "sample_size": 45,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 7658,
+                "sample_size": 48,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8289,
+                "sample_size": 34,
+                "rank_published": 14
+              }
+            }
+          ]
+        },
+        {
+          "rank": 11,
+          "availability": "100%",
+          "security": 0,
+          "cost": null,
+          "price": null,
+          "row": {
+            "station_slug": "musecz",
+            "station_name": "星流",
+            "group_name": "GPT PRO-【不降智】-027",
+            "availability_bps": 10000,
+            "stability_bps": null,
+            "sample_size": 9,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "星",
+            "windows": [
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "7.00 s",
+            "ratio": null,
+            "session": "—",
+            "input": "—",
+            "output": "—",
+            "avatarPath": "/media/station-avatars/merchant-ccfccec5-35b/v1-f9ddcbe65560a178f0e2c6f2f8183805c4378d49701b4915dad430325df1ca6e.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": null
+            },
+            {
+              "date": "2026-12-14",
+              "row": null
+            }
+          ]
+        },
+        {
+          "rank": 12,
+          "availability": "83.3%",
+          "security": 0,
+          "cost": 0.264,
+          "price": {
+            "currency": "CNY",
+            "input": 0.12,
+            "output": 0.6
+          },
+          "row": {
+            "station_slug": "happy-ai",
+            "station_name": "快乐小站",
+            "group_name": "gpt--特价较稳组",
+            "availability_bps": 8333,
+            "stability_bps": null,
+            "sample_size": 6,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "快",
+            "windows": [
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "delayed",
+              "ok",
+              "ok"
+            ],
+            "latency": "2.25 s",
+            "ratio": 0.9,
+            "session": "¥0.26",
+            "input": "¥0.12",
+            "output": "¥0.60",
+            "avatarPath": "/media/station-avatars/merchant-7e196d91-c1f/v1-4807801a8dfc2694eef5ac996f4ec8082fcb070ca5223be00ad499166e1b7ea6.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": null
+            },
+            {
+              "date": "2026-12-14",
+              "row": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "generatedAt": "2026-12-14T19:57:53.940Z",
+      "details": "https://getcheapgpt.dev/models/gpt-6-2-astra/",
+      "rows": [
+        {
+          "rank": 1,
+          "availability": "97.2%",
+          "security": 4,
+          "cost": 1.75296,
+          "price": {
+            "currency": "CNY",
+            "input": 0.7968,
+            "output": 3.984
+          },
+          "row": {
+            "station_slug": "modelflare",
+            "station_name": "Modelflare",
+            "group_name": "openai-first-topup",
+            "availability_bps": 9716,
+            "stability_bps": 9454,
+            "sample_size": 176,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "M",
+            "windows": [
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "0.88 s",
+            "ratio": 1.5,
+            "session": "¥1.75",
+            "input": "¥0.80",
+            "output": "¥3.98",
+            "avatarPath": "/media/station-avatars/merchant-a3165bb8-847/v1-46ca56a1fc03f8495b1693b6e9a1b0ea2281aa052765d1cf6eb05ac60b66a76f.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9811,
+                "stability_bps": 9421,
+                "sample_size": 106,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9733,
+                "stability_bps": 9430,
+                "sample_size": 150,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9796,
+                "stability_bps": 9530,
+                "sample_size": 196,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9727,
+                "stability_bps": 9363,
+                "sample_size": 110,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9861,
+                "stability_bps": 9558,
+                "sample_size": 144,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9840,
+                "stability_bps": 9558,
+                "sample_size": 188,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9716,
+                "stability_bps": 9440,
+                "sample_size": 176,
+                "rank_published": 1
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "availability": "100%",
+          "security": 2,
+          "cost": 3.168,
+          "price": {
+            "currency": "CNY",
+            "input": 1.44,
+            "output": 7.2
+          },
+          "row": {
+            "station_slug": "aicode",
+            "station_name": "AiCode",
+            "group_name": "018 OpenAI 不降智",
+            "availability_bps": 10000,
+            "stability_bps": 8926,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "A",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "3.47 s",
+            "ratio": 2.7,
+            "session": "¥3.17",
+            "input": "¥1.44",
+            "output": "¥7.20",
+            "avatarPath": "/media/station-avatars/merchant-2b1bbef9-885/v1-beab94b9eab4c6af7182a5aa142afe3fa52a58210e182ab5ff62be59030dcfb7.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 14,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9348,
+                "stability_bps": 7775,
+                "sample_size": 46,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8460,
+                "sample_size": 46,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8438,
+                "sample_size": 44,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9565,
+                "stability_bps": 7983,
+                "sample_size": 46,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 8148,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8595,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "availability": "100%",
+          "security": 2,
+          "cost": 3.344,
+          "price": {
+            "currency": "CNY",
+            "input": 1.52,
+            "output": 7.6
+          },
+          "row": {
+            "station_slug": "fluxlane",
+            "station_name": "智流 FluxLane",
+            "group_name": "GPT-MAX｜满血专线",
+            "availability_bps": 10000,
+            "stability_bps": 7526,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "智F",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "11.48 s",
+            "ratio": 2.8,
+            "session": "¥3.34",
+            "input": "¥1.52",
+            "output": "¥7.60",
+            "avatarPath": "/media/station-avatars/merchant-7281389a-354/v1-1fa1ba869c162c9ffe988bda6839437268f00a0b657e20c7a5c529258ba93cb3.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 8000,
+                "stability_bps": null,
+                "sample_size": 5,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9762,
+                "stability_bps": 8285,
+                "sample_size": 42,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8207,
+                "sample_size": 45,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 7802,
+                "sample_size": 48,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 7897,
+                "sample_size": 47,
+                "rank_published": 4
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "availability": "100%",
+          "security": 0,
+          "cost": 0.88,
+          "price": {
+            "currency": "CNY",
+            "input": 0.4,
+            "output": 2
+          },
+          "row": {
+            "station_slug": "poxiao",
+            "station_name": "破晓",
+            "group_name": "【限时】Codex 双十一 不降智",
+            "availability_bps": 10000,
+            "stability_bps": 7441,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "破",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "ok",
+              "ok"
+            ],
+            "latency": "12.42 s",
+            "ratio": 0.7,
+            "session": "¥0.88",
+            "input": "¥0.40",
+            "output": "¥2",
+            "avatarPath": "/media/station-avatars/merchant-4cf2b788-920/v1-6dbbed2f2808ed993a969cbf005f886330415b0180e75988318fd52ab24c7f28.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9348,
+                "stability_bps": 7005,
+                "sample_size": 46,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 7955,
+                "stability_bps": 5188,
+                "sample_size": 44,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 7778,
+                "stability_bps": 4940,
+                "sample_size": 45,
+                "rank_published": 9
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 8261,
+                "stability_bps": 5343,
+                "sample_size": 46,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9149,
+                "stability_bps": 6669,
+                "sample_size": 47,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8166,
+                "sample_size": 48,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 7434,
+                "sample_size": 47,
+                "rank_published": 10
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "availability": "95.7%",
+          "security": 0,
+          "cost": 1.76,
+          "price": {
+            "currency": "CNY",
+            "input": 0.8,
+            "output": 4
+          },
+          "row": {
+            "station_slug": "woof-api",
+            "station_name": "WoofAPI",
+            "group_name": "GPT-不降智",
+            "availability_bps": 9574,
+            "stability_bps": 8302,
+            "sample_size": 47,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "W",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "5.36 s",
+            "ratio": 1.5,
+            "session": "¥1.76",
+            "input": "¥0.80",
+            "output": "¥4",
+            "avatarPath": "/media/station-avatars/merchant-f0911cdb-fb1/v1-690147b5b081b67b117ed895f231aa2a078cb1d322659f079a7e4330447d6a41.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9583,
+                "stability_bps": 6966,
+                "sample_size": 48,
+                "rank_published": 15
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9111,
+                "stability_bps": 6836,
+                "sample_size": 45,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 8696,
+                "stability_bps": 5836,
+                "sample_size": 46,
+                "rank_published": 13
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9362,
+                "stability_bps": 7122,
+                "sample_size": 47,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9574,
+                "stability_bps": 7251,
+                "sample_size": 47,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9583,
+                "stability_bps": 8022,
+                "sample_size": 48,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 8527,
+                "sample_size": 48,
+                "rank_published": 11
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "availability": "100%",
+          "security": 0,
+          "cost": 2.992,
+          "price": {
+            "currency": "CNY",
+            "input": 1.36,
+            "output": 6.8
+          },
+          "row": {
+            "station_slug": "myapi-ai",
+            "station_name": "墨云 API",
+            "group_name": "codex",
+            "availability_bps": 10000,
+            "stability_bps": 8588,
+            "sample_size": 21,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "墨A",
+            "windows": [
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "4.64 s",
+            "ratio": 2.5,
+            "session": "¥2.99",
+            "input": "¥1.36",
+            "output": "¥6.80",
+            "avatarPath": "/media/station-avatars/merchant-793525ab-6e0/v1-9b80c56d3a766dcbc84ebbfb59f67472322b21962955819e19fc7da8179e4893.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": null
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 6,
+                "rank_published": null
+              }
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "availability": "100%",
+          "security": 0,
+          "cost": 3.5199999999999996,
+          "price": {
+            "currency": "CNY",
+            "input": 1.5999999999999999,
+            "output": 8.000000000000002
+          },
+          "row": {
+            "station_slug": "cheaprouter",
+            "station_name": "CheapRouter",
+            "group_name": "Codex稳定分组-不降智",
+            "availability_bps": 10000,
+            "stability_bps": null,
+            "sample_size": 15,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "C",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown"
+            ],
+            "latency": "2.85 s",
+            "ratio": 3,
+            "session": "¥3.52",
+            "input": "¥1.60",
+            "output": "¥8.00",
+            "avatarPath": "/media/station-avatars/merchant-c6950360-c8d/v1-73706f7ebb69b1b433b0babf2dce10dd2ed39b9a486f70c7375ce0722f42e487.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 6,
+                "rank_published": 9
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9787,
+                "stability_bps": 7722,
+                "sample_size": 47,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 8240,
+                "sample_size": 45,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8837,
+                "sample_size": 46,
+                "rank_published": 7
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 7471,
+                "sample_size": 48,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8480,
+                "sample_size": 29,
+                "rank_published": 7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "name": "GPT-6.1 Terra",
+      "generatedAt": "2026-12-14T19:57:53.879Z",
+      "details": "https://getcheapgpt.dev/models/gpt-6-1-terra/",
+      "rows": [
+        {
+          "rank": 1,
+          "availability": "100%",
+          "security": 4,
+          "cost": 7.304,
+          "price": {
+            "currency": "CNY",
+            "input": 3.32,
+            "output": 16.6
+          },
+          "row": {
+            "station_slug": "modelflare",
+            "station_name": "Modelflare",
+            "group_name": "openai-enterprise",
+            "availability_bps": 10000,
+            "stability_bps": 9738,
+            "sample_size": 138,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "M",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "1.47 s",
+            "ratio": 49.5,
+            "session": "¥7.30",
+            "input": "¥3.32",
+            "output": "¥16.60",
+            "avatarPath": "/media/station-avatars/merchant-a3165bb8-847/v1-46ca56a1fc03f8495b1693b6e9a1b0ea2281aa052765d1cf6eb05ac60b66a76f.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9793,
+                "stability_bps": 9517,
+                "sample_size": 145,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9880,
+                "stability_bps": 9625,
+                "sample_size": 167,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9700,
+                "stability_bps": 9493,
+                "sample_size": 200,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9708,
+                "stability_bps": 9465,
+                "sample_size": 171,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 9704,
+                "sample_size": 112,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 9789,
+                "sample_size": 181,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 9740,
+                "sample_size": 138,
+                "rank_published": 1
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "availability": "79.2%",
+          "security": 3,
+          "cost": 0.132,
+          "price": {
+            "currency": "CNY",
+            "input": 0.06,
+            "output": 0.3
+          },
+          "row": {
+            "station_slug": "cheapai",
+            "station_name": "CheapAI",
+            "group_name": "gpt-跌破底价",
+            "availability_bps": 7917,
+            "stability_bps": 5047,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "C",
+            "windows": [
+              "delayed",
+              "down",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok"
+            ],
+            "latency": "26.60 s",
+            "ratio": 0.9,
+            "session": "¥0.13",
+            "input": "¥0.06",
+            "output": "¥0.30",
+            "avatarPath": "/media/station-avatars/merchant-92f59e23-338/v1-0b644cff507d10dca09bb3a7fc6028d6c9ee921a767f1b9d81c5a1bc341636d1.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 7174,
+                "stability_bps": 4591,
+                "sample_size": 46,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 7333,
+                "stability_bps": 4693,
+                "sample_size": 45,
+                "rank_published": 9
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 5556,
+                "stability_bps": 3369,
+                "sample_size": 45,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 7727,
+                "stability_bps": 4866,
+                "sample_size": 44,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9333,
+                "stability_bps": 6274,
+                "sample_size": 45,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 6667,
+                "stability_bps": 4227,
+                "sample_size": 48,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 7447,
+                "stability_bps": 4754,
+                "sample_size": 47,
+                "rank_published": 10
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "availability": "100%",
+          "security": 2,
+          "cost": 0.396,
+          "price": {
+            "currency": "CNY",
+            "input": 0.18,
+            "output": 0.9
+          },
+          "row": {
+            "station_slug": "aicode",
+            "station_name": "AiCode",
+            "group_name": "018 OpenAI 不降智",
+            "availability_bps": 10000,
+            "stability_bps": 8656,
+            "sample_size": 47,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "A",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "2.45 s",
+            "ratio": 2.7,
+            "session": "¥0.40",
+            "input": "¥0.18",
+            "output": "¥0.90",
+            "avatarPath": "/media/station-avatars/merchant-2b1bbef9-885/v1-beab94b9eab4c6af7182a5aa142afe3fa52a58210e182ab5ff62be59030dcfb7.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 14,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 8190,
+                "sample_size": 45,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8449,
+                "sample_size": 45,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8708,
+                "sample_size": 44,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9783,
+                "stability_bps": 8207,
+                "sample_size": 46,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8481,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8481,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "availability": "91.7%",
+          "security": 2,
+          "cost": 0.418,
+          "price": {
+            "currency": "CNY",
+            "input": 0.19,
+            "output": 0.95
+          },
+          "row": {
+            "station_slug": "fluxlane",
+            "station_name": "智流 FluxLane",
+            "group_name": "GPT-MAX｜满血专线",
+            "availability_bps": 9167,
+            "stability_bps": 6810,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "智F",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "9.97 s",
+            "ratio": 2.8,
+            "session": "¥0.42",
+            "input": "¥0.19",
+            "output": "¥0.95",
+            "avatarPath": "/media/station-avatars/merchant-7281389a-354/v1-1fa1ba869c162c9ffe988bda6839437268f00a0b657e20c7a5c529258ba93cb3.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": null,
+                "sample_size": 5,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9767,
+                "stability_bps": 8156,
+                "sample_size": 43,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 7010,
+                "sample_size": 45,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9375,
+                "stability_bps": 7045,
+                "sample_size": 48,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9375,
+                "stability_bps": 7000,
+                "sample_size": 48,
+                "rank_published": 4
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "availability": "97.9%",
+          "security": 0,
+          "cost": 2.2,
+          "price": {
+            "currency": "USD",
+            "input": 1,
+            "output": 5
+          },
+          "row": {
+            "station_slug": "cda",
+            "station_name": "CDA",
+            "group_name": "CDA GPT Lite V1",
+            "availability_bps": 9792,
+            "stability_bps": 8257,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "C",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "7.08 s",
+            "ratio": 100,
+            "session": "¥14.8",
+            "input": "¥6.71",
+            "output": "¥33.56",
+            "avatarPath": "/media/station-avatars/merchant-57f4ab69-abe/v1-8ec5e8ca33d53f4a14a6025c0713a1045f37860882f1205b5751ac2516aa9cb5.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9787,
+                "stability_bps": 7766,
+                "sample_size": 47,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 8667,
+                "stability_bps": 5845,
+                "sample_size": 45,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 8696,
+                "stability_bps": 6294,
+                "sample_size": 46,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9318,
+                "stability_bps": 6575,
+                "sample_size": 44,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9574,
+                "stability_bps": 8209,
+                "sample_size": 47,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9375,
+                "stability_bps": 7648,
+                "sample_size": 48,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9583,
+                "stability_bps": 7715,
+                "sample_size": 48,
+                "rank_published": 9
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-1-sol",
+      "name": "GPT-6.1 Sol",
+      "generatedAt": "2026-12-14T19:57:53.926Z",
+      "details": "https://getcheapgpt.dev/models/gpt-6-1-sol/",
+      "rows": [
+        {
+          "rank": 1,
+          "availability": "98.7%",
+          "security": 4,
+          "cost": 0.43824,
+          "price": {
+            "currency": "CNY",
+            "input": 0.1992,
+            "output": 0.996
+          },
+          "row": {
+            "station_slug": "modelflare",
+            "station_name": "Modelflare",
+            "group_name": "openai-first-topup",
+            "availability_bps": 9871,
+            "stability_bps": 9564,
+            "sample_size": 155,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "M",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "0.86 s",
+            "ratio": 1.5,
+            "session": "¥0.44",
+            "input": "¥0.20",
+            "output": "¥1.00",
+            "avatarPath": "/media/station-avatars/merchant-a3165bb8-847/v1-46ca56a1fc03f8495b1693b6e9a1b0ea2281aa052765d1cf6eb05ac60b66a76f.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9752,
+                "stability_bps": 9459,
+                "sample_size": 161,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9820,
+                "stability_bps": 9430,
+                "sample_size": 111,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9773,
+                "stability_bps": 9412,
+                "sample_size": 132,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9750,
+                "stability_bps": 9419,
+                "sample_size": 160,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9864,
+                "stability_bps": 9555,
+                "sample_size": 147,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9784,
+                "stability_bps": 9493,
+                "sample_size": 185,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9871,
+                "stability_bps": 9556,
+                "sample_size": 155,
+                "rank_published": 1
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "availability": "91.7%",
+          "security": 3,
+          "cost": null,
+          "price": null,
+          "row": {
+            "station_slug": "zashmodel",
+            "station_name": "Zashmodel",
+            "group_name": "gpt-prime",
+            "availability_bps": 9167,
+            "stability_bps": 6973,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "Z",
+            "windows": [
+              "delayed",
+              "down",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "8.78 s",
+            "ratio": null,
+            "session": "—",
+            "input": "—",
+            "output": "—",
+            "avatarPath": "/media/station-avatars/merchant-5cf7678f-611/v1-b66d246904ed178661e3fe7eeb78f3c035e61d33ccd5a605a2a4d22f55d915c2.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8449,
+                "sample_size": 45,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 8000,
+                "stability_bps": 5144,
+                "sample_size": 45,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9318,
+                "stability_bps": 6900,
+                "sample_size": 44,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 7007,
+                "sample_size": 45,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 8889,
+                "stability_bps": 6204,
+                "sample_size": 45,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9583,
+                "stability_bps": 7248,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9167,
+                "stability_bps": 6582,
+                "sample_size": 48,
+                "rank_published": 2
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "availability": "89.6%",
+          "security": 3,
+          "cost": 0.264,
+          "price": {
+            "currency": "CNY",
+            "input": 0.12,
+            "output": 0.6
+          },
+          "row": {
+            "station_slug": "cheapai",
+            "station_name": "CheapAI",
+            "group_name": "gpt-跌破底价",
+            "availability_bps": 8958,
+            "stability_bps": 7448,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "C",
+            "windows": [
+              "delayed",
+              "down",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "5.74 s",
+            "ratio": 0.9,
+            "session": "¥0.26",
+            "input": "¥0.12",
+            "output": "¥0.60",
+            "avatarPath": "/media/station-avatars/merchant-92f59e23-338/v1-0b644cff507d10dca09bb3a7fc6028d6c9ee921a767f1b9d81c5a1bc341636d1.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 6739,
+                "stability_bps": 4233,
+                "sample_size": 46,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 5652,
+                "stability_bps": 3566,
+                "sample_size": 46,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 3778,
+                "stability_bps": 2208,
+                "sample_size": 45,
+                "rank_published": 7
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 5532,
+                "stability_bps": 3380,
+                "sample_size": 47,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9362,
+                "stability_bps": 6342,
+                "sample_size": 47,
+                "rank_published": 7
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 8333,
+                "stability_bps": 5509,
+                "sample_size": 48,
+                "rank_published": 7
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9149,
+                "stability_bps": 7416,
+                "sample_size": 47,
+                "rank_published": 8
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "availability": "95.8%",
+          "security": 2,
+          "cost": 0.836,
+          "price": {
+            "currency": "CNY",
+            "input": 0.38,
+            "output": 1.9
+          },
+          "row": {
+            "station_slug": "fluxlane",
+            "station_name": "智流 FluxLane",
+            "group_name": "GPT-MAX｜满血专线",
+            "availability_bps": 9583,
+            "stability_bps": 7769,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "智F",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "6.80 s",
+            "ratio": 2.8,
+            "session": "¥0.84",
+            "input": "¥0.38",
+            "output": "¥1.90",
+            "avatarPath": "/media/station-avatars/merchant-7281389a-354/v1-1fa1ba869c162c9ffe988bda6839437268f00a0b657e20c7a5c529258ba93cb3.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9783,
+                "stability_bps": 7850,
+                "sample_size": 46,
+                "rank_published": 13
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9111,
+                "stability_bps": 6739,
+                "sample_size": 45,
+                "rank_published": 13
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 7271,
+                "sample_size": 45,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8404,
+                "sample_size": 47,
+                "rank_published": 12
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9574,
+                "stability_bps": 6765,
+                "sample_size": 47,
+                "rank_published": 13
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 8072,
+                "sample_size": 48,
+                "rank_published": 13
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 8130,
+                "sample_size": 48,
+                "rank_published": 13
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "availability": "100%",
+          "security": 0,
+          "cost": 3.36,
+          "price": {
+            "currency": "CNY",
+            "input": 1.5,
+            "output": 9
+          },
+          "row": {
+            "station_slug": "xudiansuanli",
+            "station_name": "序点算力",
+            "group_name": "满血企业线路",
+            "availability_bps": 10000,
+            "stability_bps": 8471,
+            "sample_size": 47,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "序",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "3.72 s",
+            "ratio": 11.2,
+            "session": "¥3.36",
+            "input": "¥1.50",
+            "output": "¥9",
+            "avatarPath": "/media/station-avatars/merchant-2e16cda8-294/v1-14de12be37b120dcbee3a0af7288a7aa4fa5c1c7f8863aa7e8323a93a5d83708.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8496,
+                "sample_size": 47,
+                "rank_published": 5
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 3778,
+                "stability_bps": 3294,
+                "sample_size": 45,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 3556,
+                "stability_bps": 3275,
+                "sample_size": 45,
+                "rank_published": 9
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 6591,
+                "stability_bps": 4795,
+                "sample_size": 44,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8943,
+                "sample_size": 46,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8756,
+                "sample_size": 48,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8481,
+                "sample_size": 48,
+                "rank_published": 10
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "availability": "93.8%",
+          "security": 0,
+          "cost": 0.88,
+          "price": {
+            "currency": "CNY",
+            "input": 0.4,
+            "output": 2
+          },
+          "row": {
+            "station_slug": "poxiao",
+            "station_name": "破晓",
+            "group_name": "Ultra",
+            "availability_bps": 9375,
+            "stability_bps": 7283,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "破",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "7.93 s",
+            "ratio": 3,
+            "session": "¥0.88",
+            "input": "¥0.40",
+            "output": "¥2",
+            "avatarPath": "/media/station-avatars/merchant-4cf2b788-920/v1-6dbbed2f2808ed993a969cbf005f886330415b0180e75988318fd52ab24c7f28.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 6957,
+                "stability_bps": 4406,
+                "sample_size": 46,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8789,
+                "sample_size": 44,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 7556,
+                "stability_bps": 4800,
+                "sample_size": 45,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9767,
+                "stability_bps": 8156,
+                "sample_size": 43,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8026,
+                "sample_size": 46,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 7611,
+                "sample_size": 48,
+                "rank_published": 4
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9149,
+                "stability_bps": 7038,
+                "sample_size": 47,
+                "rank_published": 4
+              }
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "availability": "93.8%",
+          "security": 0,
+          "cost": 0.528,
+          "price": {
+            "currency": "CNY",
+            "input": 0.24,
+            "output": 1.2
+          },
+          "row": {
+            "station_slug": "apikl-ai",
+            "station_name": "API 快连",
+            "group_name": "GPT-Pro【主推】",
+            "availability_bps": 9375,
+            "stability_bps": 6513,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "A快",
+            "windows": [
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "down",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok"
+            ],
+            "latency": "17.34 s",
+            "ratio": 1.8,
+            "session": "¥0.53",
+            "input": "¥0.24",
+            "output": "¥1.20",
+            "avatarPath": "/media/station-avatars/merchant-045119db-75a/v1-b12d5029a4c13326671f3547f89bc3f1476b91b3664cc39b31764f0bbcdbee92.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9787,
+                "stability_bps": 7226,
+                "sample_size": 47,
+                "rank_published": 9
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 8667,
+                "stability_bps": 5688,
+                "sample_size": 45,
+                "rank_published": 9
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9318,
+                "stability_bps": 6557,
+                "sample_size": 44,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 7440,
+                "sample_size": 45,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 7850,
+                "sample_size": 45,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9375,
+                "stability_bps": 6694,
+                "sample_size": 48,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 8723,
+                "stability_bps": 5875,
+                "sample_size": 47,
+                "rank_published": 6
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "availability": "93.8%",
+          "security": 0,
+          "cost": 0.264,
+          "price": {
+            "currency": "CNY",
+            "input": 0.12,
+            "output": 0.6
+          },
+          "row": {
+            "station_slug": "znb-ai",
+            "station_name": "ZNB.ai",
+            "group_name": "znb-gpt-特惠",
+            "availability_bps": 9375,
+            "stability_bps": 6441,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "ZN",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "19.37 s",
+            "ratio": 0.9,
+            "session": "¥0.26",
+            "input": "¥0.12",
+            "output": "¥0.60",
+            "avatarPath": null
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9130,
+                "stability_bps": 6446,
+                "sample_size": 46,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 7111,
+                "stability_bps": 4430,
+                "sample_size": 45,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 8043,
+                "stability_bps": 5398,
+                "sample_size": 46,
+                "rank_published": 10
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 8636,
+                "stability_bps": 7017,
+                "sample_size": 44,
+                "rank_published": 9
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8449,
+                "sample_size": 45,
+                "rank_published": 9
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8854,
+                "sample_size": 48,
+                "rank_published": 11
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9375,
+                "stability_bps": 6621,
+                "sample_size": 48,
+                "rank_published": 11
+              }
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "availability": "72.9%",
+          "security": 0,
+          "cost": 0.44,
+          "price": {
+            "currency": "CNY",
+            "input": 0.2,
+            "output": 1
+          },
+          "row": {
+            "station_slug": "sidrune-ai",
+            "station_name": "Sidrune AI",
+            "group_name": "GPT-限时福利",
+            "availability_bps": 7292,
+            "stability_bps": 6130,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "SA",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "delayed",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "5.07 s",
+            "ratio": 1.5,
+            "session": "¥0.44",
+            "input": "¥0.20",
+            "output": "¥1",
+            "avatarPath": "/media/station-avatars/merchant-955eb49b-34a/v1-f1c40c1e027411ad0401139265db89ee4601eb937dd2041a13ef866b87e6aad3.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 5319,
+                "stability_bps": 4482,
+                "sample_size": 47,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 6667,
+                "stability_bps": 4112,
+                "sample_size": 45,
+                "rank_published": 7
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 7609,
+                "stability_bps": 4873,
+                "sample_size": 46,
+                "rank_published": 6
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 5682,
+                "stability_bps": 3487,
+                "sample_size": 44,
+                "rank_published": 7
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9565,
+                "stability_bps": 6752,
+                "sample_size": 46,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 7424,
+                "sample_size": 48,
+                "rank_published": 8
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 7917,
+                "stability_bps": 6602,
+                "sample_size": 48,
+                "rank_published": 9
+              }
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "availability": "72.9%",
+          "security": 0,
+          "cost": 0.704,
+          "price": {
+            "currency": "CNY",
+            "input": 0.32,
+            "output": 1.6
+          },
+          "row": {
+            "station_slug": "wanmoapi",
+            "station_name": "万模中转站",
+            "group_name": "GPT 混合号池pro兜底 0.08x",
+            "availability_bps": 7292,
+            "stability_bps": 5463,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "万",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok"
+            ],
+            "latency": "10.68 s",
+            "ratio": 2.4,
+            "session": "¥0.70",
+            "input": "¥0.32",
+            "output": "¥1.60",
+            "avatarPath": "/media/station-avatars/merchant-ba425996-9cc/v1-acc91f232f233ac230503d7cbf41e2bf148e4c6e565ae3718df79eb93022e9a8.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 6304,
+                "stability_bps": 3836,
+                "sample_size": 46,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 6000,
+                "stability_bps": 3772,
+                "sample_size": 45,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 2889,
+                "stability_bps": 1934,
+                "sample_size": 45,
+                "rank_published": 15
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 4318,
+                "stability_bps": 2932,
+                "sample_size": 44,
+                "rank_published": 15
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 7778,
+                "stability_bps": 6597,
+                "sample_size": 45,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 4792,
+                "stability_bps": 3908,
+                "sample_size": 48,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 6458,
+                "stability_bps": 4580,
+                "sample_size": 48,
+                "rank_published": 14
+              }
+            }
+          ]
+        },
+        {
+          "rank": 11,
+          "availability": "0%",
+          "security": 0,
+          "cost": 2.2,
+          "price": {
+            "currency": "CNY",
+            "input": 1,
+            "output": 5
+          },
+          "row": {
+            "station_slug": "tokenlynk",
+            "station_name": "飞梁API",
+            "group_name": "GPT-包稳定不降智【推荐】",
+            "availability_bps": 0,
+            "stability_bps": null,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "飞",
+            "windows": [
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down"
+            ],
+            "latency": "—",
+            "ratio": 7.4,
+            "session": "¥2.20",
+            "input": "¥1",
+            "output": "¥5",
+            "avatarPath": "/media/station-avatars/merchant-316d7f43-b18/v1-1246881d0a18aa4d9e67fadb280bdae2f0be38f70b64ac8a3390b500ded37cd2.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 0,
+                "stability_bps": null,
+                "sample_size": 45,
+                "rank_published": 15
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 0,
+                "stability_bps": null,
+                "sample_size": 44,
+                "rank_published": 15
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 0,
+                "stability_bps": null,
+                "sample_size": 45,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 0,
+                "stability_bps": null,
+                "sample_size": 45,
+                "rank_published": 14
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 0,
+                "stability_bps": null,
+                "sample_size": 45,
+                "rank_published": 15
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 0,
+                "stability_bps": null,
+                "sample_size": 48,
+                "rank_published": 15
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 0,
+                "stability_bps": null,
+                "sample_size": 48,
+                "rank_published": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gpt-5-6-terra",
+      "name": "GPT-5.6 Terra",
+      "generatedAt": "2026-12-14T19:57:53.587Z",
+      "details": "https://getcheapgpt.dev/models/gpt-5-6-terra/",
+      "rows": [
+        {
+          "rank": 1,
+          "availability": "98.9%",
+          "security": 4,
+          "cost": 0.446208,
+          "price": {
+            "currency": "CNY",
+            "input": 0.1992,
+            "output": 1.1952
+          },
+          "row": {
+            "station_slug": "modelflare",
+            "station_name": "Modelflare",
+            "group_name": "openai-first-topup",
+            "availability_bps": 9894,
+            "stability_bps": 9637,
+            "sample_size": 188,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "M",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "1.03 s",
+            "ratio": 1.5,
+            "session": "¥0.45",
+            "input": "¥0.20",
+            "output": "¥1.20",
+            "avatarPath": "/media/station-avatars/merchant-a3165bb8-847/v1-46ca56a1fc03f8495b1693b6e9a1b0ea2281aa052765d1cf6eb05ac60b66a76f.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9881,
+                "stability_bps": 9623,
+                "sample_size": 168,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 9815,
+                "stability_bps": 9440,
+                "sample_size": 108,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 9742,
+                "stability_bps": 9491,
+                "sample_size": 194,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 9778,
+                "stability_bps": 9500,
+                "sample_size": 180,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 9833,
+                "stability_bps": 9556,
+                "sample_size": 180,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9885,
+                "stability_bps": 9625,
+                "sample_size": 174,
+                "rank_published": 1
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 9894,
+                "stability_bps": 9637,
+                "sample_size": 188,
+                "rank_published": 1
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "availability": "87.5%",
+          "security": 2,
+          "cost": 0.8512,
+          "price": {
+            "currency": "CNY",
+            "input": 0.38,
+            "output": 2.28
+          },
+          "row": {
+            "station_slug": "fluxlane",
+            "station_name": "智流 FluxLane",
+            "group_name": "GPT-MAX｜满血专线",
+            "availability_bps": 8750,
+            "stability_bps": 6857,
+            "sample_size": 48,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "智F",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "down",
+              "delayed",
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "7.57 s",
+            "ratio": 2.8,
+            "session": "¥0.85",
+            "input": "¥0.38",
+            "output": "¥2.28",
+            "avatarPath": "/media/station-avatars/merchant-7281389a-354/v1-1fa1ba869c162c9ffe988bda6839437268f00a0b657e20c7a5c529258ba93cb3.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": {
+                "availability_bps": 9783,
+                "stability_bps": 7172,
+                "sample_size": 46,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-09",
+              "row": {
+                "availability_bps": 8444,
+                "stability_bps": 5641,
+                "sample_size": 45,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-10",
+              "row": {
+                "availability_bps": 8667,
+                "stability_bps": 5884,
+                "sample_size": 45,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-11",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 8426,
+                "sample_size": 43,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-12",
+              "row": {
+                "availability_bps": 10000,
+                "stability_bps": 7368,
+                "sample_size": 45,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-13",
+              "row": {
+                "availability_bps": 9792,
+                "stability_bps": 7606,
+                "sample_size": 48,
+                "rank_published": 3
+              }
+            },
+            {
+              "date": "2026-12-14",
+              "row": {
+                "availability_bps": 8333,
+                "stability_bps": 6150,
+                "sample_size": 48,
+                "rank_published": 3
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "availability": "100%",
+          "security": 0,
+          "cost": 0.4032,
+          "price": {
+            "currency": "CNY",
+            "input": 0.18,
+            "output": 1.08
+          },
+          "row": {
+            "station_slug": "wuxiankeneng",
+            "station_name": "wuxiankeneng",
+            "group_name": "0.09不降质分组",
+            "availability_bps": 10000,
+            "stability_bps": null,
+            "sample_size": 7,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "W",
+            "windows": [
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "ok",
+              "ok",
+              "unknown",
+              "unknown",
+              "ok",
+              "ok"
+            ],
+            "latency": "3.38 s",
+            "ratio": 1.3,
+            "session": "¥0.40",
+            "input": "¥0.18",
+            "output": "¥1.08",
+            "avatarPath": "/media/station-avatars/merchant-21c500cf-868/v1-3614dd802ff92f0436d0d872a0c2cf683044f09b0bf34f3745ad19bc9d09ced2.webp"
+          },
+          "history": [
+            {
+              "date": "2026-12-08",
+              "row": null
+            },
+            {
+              "date": "2026-12-09",
+              "row": null
+            },
+            {
+              "date": "2026-12-10",
+              "row": null
+            },
+            {
+              "date": "2026-12-11",
+              "row": null
+            },
+            {
+              "date": "2026-12-12",
+              "row": null
+            },
+            {
+              "date": "2026-12-13",
+              "row": null
+            },
+            {
+              "date": "2026-12-14",
+              "row": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "calculators": []
+}

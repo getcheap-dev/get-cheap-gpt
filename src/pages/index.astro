@@ -1,0 +1,55 @@
+---
+import { feed, boards } from '../data'
+import { key, dictionary, origin } from '../site'
+import Directory from '../Directory.astro'
+import Tool from '../gpt/Home.astro'
+import '../shell.css'
+const locale='zh-CN'
+const t=dictionary(locale)
+const title=feed.brand+' · '+t[key+'Title']
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="icon" href={origin+'/favicon.png'}/>
+  <title>{title}</title>
+  <link rel="canonical" href={origin+'/'}/>
+  <meta name="robots" content="noindex"/>
+  <meta name="description" content={t[key+'Description']}/>
+</head>
+<body class={key} data-current={boards[0].id}>
+  <header class="site-top">
+    <div class="mast">
+      <a class="brand" href={origin}><img src={origin+'/favicon.png'} width="42" height="42" alt=""/>{feed.brand}</a>
+      <nav class="primary" aria-label={feed.brand}>
+        <a href="#stations" aria-current="page">{t.stations}</a>
+        <a href={origin+'/models/'}>{t.catalog} ↗</a>
+        <a href={origin+'/official-prices/'}>{t.subscriptions} ↗</a>
+        {key==='ai' && <a href={origin+'/prices/'}>{t.calculator} ↗</a>}
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="opening">
+      <img class="scene" width="1536" height="512" src={origin+'/scene.webp'} alt=""/>
+      <div class="title-block">
+        <div class="release-date">{t.archive} · {feed.date}</div>
+        <h1>{t[key+'Title']}</h1>
+        <dl class="figures"><div><dt>{t.modelName}</dt><dd>{boards.length}</dd></div></dl>
+      </div>
+    </div>
+    <Directory locale={locale}/>
+    <div id="tool"><Tool t={t} locale={locale}/></div>
+  </main>
+  <footer class="foot"><span>{t.disclosure}</span><a href={feed.archive}>Folkbench · {feed.date} · JSON ↗</a></footer>
+  <script>
+    import { mountChoices } from '../choice'
+    import { setupDirectory } from '../directory'
+    import '../gpt/client'
+    mountChoices()
+    setupDirectory(path=>path)
+  </script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+---
+import Choice from './Choice.astro'
+import type { SupportedLocale } from './site'
+import { boards, prices, type Board } from './data'
+import { capabilityLink, detailIds, dictionary, hasDetails, home, key, modelLink, pagePath, visit } from './site'
+import { amount } from './money'
+interface Props { locale: SupportedLocale; detail?: Board }
+const { locale, detail } = Astro.props
+const t = dictionary(locale)
+const active = detail ?? boards[0]
+const tabs = boards.slice(0, key === 'ai' ? 5 : 7)
+const selected = detail ? [detail] : key === 'ai' ? boards : boards.filter(board => board === active || !detailIds.has(board.id))
+function switchTo(id: string) {
+  if (!detail && key==='ai') return '#' + id
+  return detail || detailIds.has(id) ? modelLink(locale,id) + (detailIds.has(id) ? '#stations' : '') : '#' + id
+}
+---
+<nav id="stations" class="models" aria-label={t.model}>
+  <div class="tab-strip">
+  {tabs.map(model =>
+    <a href={switchTo(model.id)} data-switch={model.id} data-action={key !== 'ai' && detailIds.has(model.id) ? 'model' : undefined} aria-current={model.id===active.id ? 'true' : undefined}>
+      <span class="tab-symbol" aria-hidden="true"></span>{model.name}
+    </a>)}
+  </div>
+  {boards.length > 2 && <div class:list={["menu-holder",{ "compact-only": boards.length <= tabs.length }]}>
+    <Choice id="more-models" label={t.more} kind="models" t={t} initial={boards.indexOf(active)}
+      items={boards.map(model => ({ value:model.id, modelId:model.id, name:model.name, note:t.station+' · '+model.rows.length, path:switchTo(model.id) }))} />
+    <noscript>{boards.slice(tabs.length).map(model => <a href={switchTo(model.id)}>{model.name}</a>)}</noscript>
+  </div>}
+</nav>
+{selected.map(board =>
+  <section class="listing" id={board.id} data-listing={board.id} data-generated={board.generatedAt}>
+    <div class="list-title">
+      <h2>{t.stations}</h2>
+      <span class="current-model">{board.name}</span>
+      <span class="count">{board.rows.length}</span>
+      <div class="model-links">
+        {!detail && board.evidence && <a class="model-link" data-action="model"
+          href={hasDetails(board) ? capabilityLink(locale,board) : pagePath(locale,'models')+'#'+board.id}>{t.catalog} →</a>}
+        {key==='ai' && prices.some(item=>item.id===board.id) && <a class="model-link" data-action="prices" href={pagePath(locale,'prices')+'#'+board.id}>{t.costHeading} →</a>}
+        {detail && <a class="model-link" data-action="model" href={home(locale)}>{t.back} →</a>}
+      </div>
+    </div>
+    <div class="table-shell">
+      <table aria-label={board.name + ' · ' + t.stations}>
+        <thead><tr>
+          <th scope="col" aria-label={t.rank}>#</th>
+          <th scope="col">{t.station}</th>
+          <th scope="col">{t.availability}</th>
+          <th scope="col">{t.safety}</th>
+          <th scope="col">{t.latency}</th>
+          <th scope="col">{t.session}</th>
+          <th scope="col" title={t.perMillion}>{t.inputRate}</th>
+          <th scope="col" title={t.perMillion}>{t.outputRate}</th>
+          <th scope="col">{t.officialRatio}</th>
+          <th scope="col">{t.samples}</th>
+        </tr></thead>
+        <tbody>
+          {board.rows.map(({ row, rank, list, price, cost, security, availability }, position) => {
+            const windows = (list?.windows ?? []).slice(-24)
+            const ticks = [...Array(24 - windows.length).fill('unknown'), ...windows]
+            const ratio = list?.ratio
+            return (
+              <tr id={'route-'+board.id+'-'+row.station_slug}>
+                <td class="place"><b>{rank ?? '—'}</b></td>
+                <th scope="row"><a class="out" href={visit(row.station_slug)} target="_blank" rel="sponsored noopener noreferrer" title={t.visit}>
+                  <span class="mark" aria-hidden="true">
+                    {list?.initials?.slice(0,2) || Array.from(row.station_name)[0]}
+                    {list?.avatarPath && <img loading={board === active && position < 3 ? 'eager' : 'lazy'} decoding="async" alt="" width="32" height="32"
+                      referrerpolicy="no-referrer" src={'https://folkbench.com'+list.avatarPath} />}
+                  </span>
+                  <span class="identity"><strong>{row.station_name} <i aria-hidden="true">↗</i></strong><small>{row.group_name}</small></span>
+                </a></th>
+                <td class="uptime" data-field={t.availability}>
+                  <span class="health"><span>{availability}</span><span class="ticks" aria-hidden="true">
+                    {ticks.map(kind => <i data-state={kind}/>)}
+                  </span></span>
+                </td>
+                <td class="tier" data-field={t.safety}><span data-level={security ?? 'unknown'}>{security===null ? '—' : t.level.replace('{n}',String(security))}</span></td>
+                <td class="latency" data-field={t.latency}>{list?.latency ?? '—'}</td>
+                <td class="session" data-field={t.session}>{list?.session ?? (price && cost !== null ? price.currency+' '+amount(cost,locale) : '—')}</td>
+                <td data-field={t.inputRate}>{list?.input ?? (price ? price.currency+' '+amount(price.input,locale) : '—')}</td>
+                <td data-field={t.outputRate}>{list?.output ?? (price ? price.currency+' '+amount(price.output,locale) : '—')}</td>
+                <td class="muted" data-field={t.officialRatio}>{ratio == null ? '—' : (ratio >= 10 ? Math.round(ratio) : ratio)+'%'}</td>
+                <td class="muted" data-field={t.samples}>{row.sample_size}</td>
+              </tr>
+            )
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>)}
+<style>
+  .models,.list-title,.out,.health,.ticks { display: flex; align-items: center; }
+  .models { gap: 9px; flex-wrap:wrap; margin:20px 0 26px; }
+  .tab-strip { display:flex; align-items:center; gap:9px; flex-wrap:wrap; min-width:0; }
+  .compact-only { display:none; }
+  .menu-holder { max-width:min(100%,300px); }
+  :global(.claude) .tab-strip { gap:0 18px; }
+  .tab-strip > a,.models noscript a {
+    display: inline-flex; gap: 8px; align-items: center; border-radius: var(--control-radius); padding: 9px 17px;
+    min-height:40px; border:1px solid var(--line-strong); color:var(--ink); background: var(--surface);
+    font-size:14px; letter-spacing:-.01em; transition:border-color .16s,background-color .16s;
+  }
+  .tab-strip > a:hover { border-color:var(--accent); color:var(--accent); }
+  .tab-strip > a[aria-current] { background:var(--action); color:var(--action-text); border-color:var(--action); }
+  .tab-symbol { display:none; width:7px; height:7px; background:currentColor; border-radius:50%; }
+  :global(.ai) .tab-strip > a[aria-current] .tab-symbol { display:block; background:#ff8657; }
+  :global(.gpt) .tab-strip > a { font: 13px var(--mono); border-color:var(--line); }
+  :global(.gpt) .tab-strip > a[aria-current] { color:var(--accent); background:var(--tint); border-color:#356b6a; }
+  :global(.gpt) .tab-symbol { display:block; border-radius:2px; color:#425678; }
+  :global(.gpt) a[aria-current] .tab-symbol { color:var(--accent); box-shadow:0 0 8px #73ecc97a; }
+  :global(.claude) .models { gap: 2px 19px; border-bottom:1px solid var(--line-strong); margin-top:10px; }
+  :global(.claude) .tab-strip > a { padding:14px 5px; position:relative; border:0; background:none; font:18px var(--book); }
+  :global(.claude) .tab-strip > a[aria-current] { color:var(--accent); }
+  :global(.claude) .tab-strip > a[aria-current]::after { content:""; height:2px; position:absolute; inset:auto 0 -1px; background:var(--accent); }
+  .listing { scroll-margin-top: 15px; }
+  .listing + .listing { margin-top: 22px; }
+  .list-title { flex-wrap: wrap; gap: 10px; margin: 0 0 17px; font-size: 14px; color: var(--muted); }
+  h2 { margin: 0; color: var(--ink); font-size: 26px; display: flex; align-items: center; gap: 12px; letter-spacing: -.03em; }
+  h2::before { content: ''; background: var(--accent); width: 4px; height: 23px; border-radius: 2px; }
+  .count { border-radius: 6px; padding: 2px 6px; background: var(--tint); color: var(--accent); }
+  .model-links { margin-left:auto; display:flex; flex-wrap:wrap; gap:8px; }
+  .model-link { color:var(--accent); font-size:14px; display:inline-flex; align-items:center; min-height:32px; gap:6px; }
+  .current-model { font-weight:500; color:var(--ink); font-size:16px; letter-spacing:-.025em; }
+  :global(.claude) .current-model { font:20px var(--book); }
+  :global(.claude) h2 { font-weight:400; }
+  :global(.gpt) .current-model { font:14px var(--mono); color:var(--accent); }
+  :global(.gpt) h2::before { width:12px; border-radius:0; height:17px; background:repeating-linear-gradient(90deg,var(--accent) 0 2px,transparent 2px 5px); transform:skew(-12deg); }
+  :global(.ai) .model-link { padding:7px 13px; border-radius:var(--control-radius); background:var(--tint); }
+  :global(.claude) h2::before { height:12px; width:12px; transform:rotate(45deg); border-radius:1px; }
+
+  .model-link:hover { text-decoration: underline; }
+  .table-shell { border: 1px solid var(--line); background: var(--surface); border-radius:var(--corners); box-shadow:var(--low-shadow); overflow:hidden; }
+  table { width: 100%; border-collapse: collapse; text-align: center; font-size: 14px; line-height: 1.35; }
+  th,td { padding: 11px clamp(5px,.78vw,14px); }
+  thead { font-size: 12px; color: var(--muted); background:var(--header-bg,var(--paper)); }
+  thead th { overflow-wrap: anywhere; padding-block: 14px; }
+  thead th:first-child,.place { padding-left: 18px; width: 4%; }
+  thead th:nth-child(2),tbody th { width:24%; text-align:left; }
+  tbody tr { border-top: 1px solid var(--line); }
+  tbody tr:hover { background: var(--hover); }
+  @media (min-width:941px) { tbody td { white-space:nowrap; } }
+  .place,.muted { color: var(--muted); }
+  .place b { display:inline-grid; width:25px; height:25px; place-items:center; font-weight:400; }
+  tbody tr:nth-child(-n+3) .place b { background:var(--tint); color:var(--accent); border-radius:6px; font-weight:500; }
+  :global(.ai) tbody tr:nth-child(-n+3) .place b { border-radius:50%; }
+  :global(.ai) tbody tr:first-child .place b { background:#fe7035; color:#251407; }
+  :global(.ai) thead { background:#fffdfa; }
+  :global(.ai) .session { color:var(--accent); font-weight:500; }
+  :global(.gpt) thead { background:#142338; }
+  :global(.gpt) td:not(.tier) { font-family:var(--mono); }
+  :global(.gpt) .latency { color:var(--accent); }
+  :global(.gpt) .ticks [data-state=ok] { background:#4ccea9; }
+  :global(.gpt) .ticks [data-state=unknown] { background:#29384c; }
+  :global(.gpt) .tier span { background:#273345; color:#becee0; }
+  :global(.gpt) .tier [data-level="4"] { color:#74e5bd; background:#153d3d; }
+  :global(.gpt) .tier [data-level="3"] { color:#91c8f6; background:#1d3552; }
+  :global(.gpt) .tier [data-level="2"] { color:#b4bfff; background:#28335f; }
+  :global(.gpt) .tier [data-level="1"] { color:#dfb6fc; background:#492960; }
+  :global(.claude) thead { background:#f2ece2; }
+  :global(.claude) .tier span { border-radius:5px; }
+  :global(.claude) .ticks [data-state=ok] { background:#488465; }
+  :global(.claude) .identity strong { font:17px var(--book); }
+  :global(.claude) .place b { font:18px var(--book); }
+
+  tr:nth-child(-n+3) .place { color: var(--ink); font-weight: 500; }
+  .out { gap: 12px; }
+  .out:hover strong,.out:focus-visible strong,.out:hover i { color: var(--accent); }
+  .mark { display: grid; position: relative; width: 30px; height: 30px; place-items: center; flex: none; border-radius: 7px; background: var(--tint); color: var(--accent); font-size: 11px; overflow: hidden; }
+  .mark img { position: absolute; inset: 0; object-fit: contain; background:white; width:100%; height:100%; }
+  .identity { min-width: 0; font-size: 15px; overflow-wrap: anywhere; }
+  .identity small { color: var(--muted); display: block; font-weight: 400; margin-top: 4px; font-size: 12px; }
+  .identity i { font-style: normal; color: #8c93a0; font-size: 12px; }
+  .health { justify-content: center; gap: 12px; }
+  .health > span:first-child { width:61px; text-align: right; font-weight: 500; font-size: 15px; }
+  .ticks { width: clamp(94px,10.5vw,152px); height: 15px; gap: 2px; }
+  .ticks i { flex: 1; height: 100%; background: #e5e8eb; border-radius: 2px; }
+  .ticks [data-state=ok] { background: #099971; }
+  .ticks [data-state=delayed] { background: #db7e14; }
+  .ticks [data-state=down] { background: #d44747; }
+  .tier span { display: inline-block; background: #eef0f3; color: #45546a; border-radius: 20px; font-size: 12px; padding: 3px 9px; font-weight: 500; }
+  .tier [data-level="4"] { background: #e2f3eb; color: #007653; }
+  .tier [data-level="3"] { background: #e6f4fb; color: #166885; }
+  .tier [data-level="2"] { background: #e9efff; color: #284fbe; }
+  .tier [data-level="1"] { background: #f1ecff; color: #6f48a4; }
+  @media (max-width: 1080px) {
+    table { font-size: 13px; }
+    th,td { padding-inline: 6px; }
+    .ticks { gap: 1px; width: 78px; }
+    .out,.health { gap: 6px; }
+    .identity { font-size: 14px; }
+    thead th:nth-child(2),tbody th { width: 20%; }
+  }
+  @media (max-width: 940px) {
+    .models { margin: 13px 0 21px; gap: 6px; }
+    .tab-strip > a,.models noscript a,:global(.gpt) .tab-strip > a { font-size: 13px; padding: 7px 10px; min-height:36px; }
+    :global(.claude) .models { column-gap:10px; }
+    :global(.claude) .tab-strip > a { font-size:16px; padding:9px 3px; }
+    :global(.gpt) .models .tab-symbol { display:none; }
+    .current-model,:global(.gpt) .current-model { font-size:13px; }
+    :global(.claude) .current-model { font-size:16px; }
+    :global(.ai) .model-link { padding: 5px 8px; }
+    :global(.gpt) td[data-field]::before { font-family:var(--sans); }
+    .list-title { gap: 7px; font-size: 13px; margin-bottom: 12px; }
+    h2 { font-size: 21px; gap: 7px; }
+    .model-link { font-size: 12px; }
+    table,tbody { display: block; }
+    thead { display: none; }
+    tbody tr { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 11px 9px; text-align: left; padding: 15px; }
+    tbody tr:first-child { border: 0; }
+    tbody th,tbody td,.place { padding: 0; width: auto; }
+    .place { grid-area: 1 / 1 / 2 / 2; align-self: center; }
+    tbody th { grid-area: 1 / 1 / 2 / 5; margin-left: 32px; }
+    .out { gap: 9px; }
+    .tier { grid-area: 1 / 5 / 2 / 7; align-self: center; justify-self: end; }
+    .uptime { grid-column: 1/-1; }
+    .health { justify-content: start; gap: 9px; }
+    .health > span:first-child { text-align: left; }
+    .ticks { max-width: 200px; flex: 1; gap: 3px; height: 13px; }
+    td:not(.tier,.uptime,.place) { grid-column:span 2; min-width:0; display:flex; flex-direction:column; justify-content:space-between; white-space:normal; overflow-wrap:anywhere; }
+    td:not(.tier,.uptime,.place)::before { display:block; content:attr(data-field); color:var(--muted); font:11px/1.4 var(--sans); margin-bottom:3px; white-space:normal; hyphens:auto; overflow-wrap:anywhere; }
+  }
+  @media (min-width:941px) and (max-width:1250px) {
+    :global(.gpt) td:not(.tier) { font-size:12px; }
+    .health { gap:5px; }
+    .identity small { max-width:185px; }
+    thead th:nth-child(2),tbody th { width:19%; }
+    .ticks { width:82px; gap:1px; }
+    .tier span { padding-inline:5px; }
+  }
+  @media(max-width:940px) {
+    .models,:global(.claude) .models { flex-wrap:nowrap; align-items:center; gap:8px; }
+    .tab-strip,:global(.claude) .tab-strip { flex:1; overflow-x:auto; scrollbar-width:none; flex-wrap:nowrap; gap:7px; }
+    .tab-strip::-webkit-scrollbar { display:none; }
+    .tab-strip > a { flex-shrink:0; }
+    .tab-strip > a:focus-visible { outline-offset:-2px; }
+    .compact-only { display:block; }
+    .menu-holder { flex:0 0 auto; max-width:42%; }
+    :global(.claude) .models { padding-bottom:7px; }
+    :global(.claude) .tab-strip > a[aria-current]::after { bottom:0; }
+  }
+  @media(max-width:650px) {
+    .models.enhanced .tab-strip { display:none; }
+    .models .menu-holder { width:100%; max-width:none; }
+    :global(.claude) .models { border-bottom:0; padding:0; margin-block:15px; }
+  }
+  @media(max-width:520px) {
+    :global(.ai) .model-links { flex-basis:100%; }
+    .models { margin-bottom:16px; }
+    .list-title { gap:6px; }
+    .count { font-size:11px; padding:2px 4px; }
+    .model-link { font-size:12px; }
+    tbody tr { padding:14px; }
+  }
+  .models:not(.enhanced) :global(.chooser) { display:none; }
+</style>

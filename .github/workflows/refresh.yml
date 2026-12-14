@@ -1,0 +1,72 @@
+name: Refresh public rankings
+on:
+  schedule:
+    - cron: '17 13 * * *'
+    - cron: '17 16 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: daily-ranking
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.event.repository.fork == false && github.event.repository.name == 'get-cheap-gpt' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    outputs:
+      digest: ${{ steps.snapshot.outputs.digest }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: '1.3.14'
+      - name: Fetch the published ranking and verify the frontend
+        env:
+          ASTRO_TELEMETRY_DISABLED: '1'
+        run: |
+          bun run refresh
+          bun install --ignore-scripts
+          bun run build
+          test -s dist/index.html
+          grep -Fq 'data-listing=' dist/index.html
+      - id: snapshot
+        run: echo "digest=$(sha256sum snapshot.json README.md | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+  update:
+    needs: refresh
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: '1.3.14'
+      - name: Require the same snapshot as the read-only build
+        env:
+          EXPECTED: ${{ needs.refresh.outputs.digest }}
+        run: |
+          bun run refresh
+          test "$(sha256sum snapshot.json README.md | sha256sum | cut -d' ' -f1)" = "$EXPECTED"
+      - name: Update only the snapshot and README on the current main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          chmod +x .githooks/pre-commit .githooks/pre-push
+          git config core.hooksPath .githooks
+          git add -- snapshot.json README.md
+          git diff --cached --quiet && exit 0
+          git commit -m "同步公开评测榜单 $(jq -r .date snapshot.json)"
+          gh auth setup-git
+          git push origin HEAD:main
