@@ -1,5 +1,6 @@
 ---
 import Choice from './Choice.astro'
+import Probe from './Probe.astro'
 import type { SupportedLocale } from './site'
 import { boards, prices, type Board } from './data'
 import { capabilityLink, detailIds, dictionary, hasDetails, home, key, modelLink, pagePath, visit } from './site'
@@ -78,9 +79,7 @@ function switchTo(id: string) {
                   </span></span>
                 </td>
                 <td class="probe" data-field={t.probeRate}>
-                  {probe ? <span title={probe.time.slice(0,16).replace('T',' ')+' UTC'}>
-                    <b>{(probe.agree*100/probe.total).toFixed(1)}%</b><small>{probe.agree}/{probe.total}</small>
-                  </span> : <small>{t.untested}</small>}
+                  <Probe t={t} probe={probe} stack />
                 </td>
                 <td class="tier" data-field={t.safety}><span data-level={security ?? 'unknown'}>{security===null ? '—' : t.level.replace('{n}',String(security))}</span></td>
                 <td class="latency" data-field={t.latency}>{list?.latency ?? '—'}</td>
@@ -147,8 +146,7 @@ function switchTo(id: string) {
   tbody tr { border-top: 1px solid var(--line); }
   tbody tr:hover { background: var(--hover); }
   @media (min-width:941px) { tbody td { white-space:nowrap; } }
-  .probe small { display:block; color:var(--muted); font:12px/1.4 var(--sans); white-space:normal; overflow-wrap:anywhere; }
-  .probe b { font-weight:500; font-variant-numeric:tabular-nums; }
+  .probe { font-variant-numeric:tabular-nums; }
   .place,.muted { color: var(--muted); }
   .place b { display:inline-grid; width:25px; height:25px; place-items:center; font-weight:400; }
   tbody tr:nth-child(-n+3) .place b { background:var(--tint); color:var(--accent); border-radius:6px; font-weight:500; }
@@ -225,7 +223,6 @@ function switchTo(id: string) {
     .uptime { grid-column: 1/-1; }
     tbody tr td.probe[data-field] { grid-column:1 / -1; flex-direction:row; align-items:center; justify-content:flex-start; gap:9px; }
     tbody tr td.probe[data-field]::before { margin:0; }
-    .probe span { display:flex; gap:8px; align-items:baseline; }
     .health { justify-content: start; gap: 9px; }
     .health > span:first-child { text-align: left; }
     .ticks { max-width: 200px; flex: 1; gap: 3px; height: 13px; }

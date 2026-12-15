@@ -1,0 +1,15 @@
+---
+import type { RelaySitesCopy } from './site'
+import { probeReading, type Reading } from './probe-reading'
+import './probe.css'
+interface Props { t: RelaySitesCopy; probe?: Reading; stack?: boolean }
+const { t,probe,stack }=Astro.props
+const { percent,count,attrs }=probeReading(probe,t)
+---
+<button class="route-probe" type="button" data-stack={stack || undefined} {...attrs}>
+  <b>{percent}</b>{count && <small>{count}</small>}
+</button>
+<script>
+  import {mountProbeHints} from './probe-popover'
+  mountProbeHints()
+</script>
