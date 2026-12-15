@@ -47,6 +47,7 @@ function switchTo(id: string) {
           <th scope="col" aria-label={t.rank}>#</th>
           <th scope="col">{t.station}</th>
           <th scope="col">{t.availability}</th>
+          <th scope="col">{t.probeRate}</th>
           <th scope="col">{t.safety}</th>
           <th scope="col">{t.latency}</th>
           <th scope="col">{t.session}</th>
@@ -56,7 +57,7 @@ function switchTo(id: string) {
           <th scope="col">{t.samples}</th>
         </tr></thead>
         <tbody>
-          {board.rows.map(({ row, rank, list, price, cost, security, availability }, position) => {
+          {board.rows.map(({ row, rank, list, price, cost, security, availability, probe }, position) => {
             const windows = (list?.windows ?? []).slice(-24)
             const ticks = [...Array(24 - windows.length).fill('unknown'), ...windows]
             const ratio = list?.ratio
@@ -75,6 +76,11 @@ function switchTo(id: string) {
                   <span class="health"><span>{availability}</span><span class="ticks" aria-hidden="true">
                     {ticks.map(kind => <i data-state={kind}/>)}
                   </span></span>
+                </td>
+                <td class="probe" data-field={t.probeRate}>
+                  {probe ? <span title={probe.time.slice(0,16).replace('T',' ')+' UTC'}>
+                    <b>{(probe.agree*100/probe.total).toFixed(1)}%</b><small>{probe.agree}/{probe.total}</small>
+                  </span> : <small>{t.untested}</small>}
                 </td>
                 <td class="tier" data-field={t.safety}><span data-level={security ?? 'unknown'}>{security===null ? '—' : t.level.replace('{n}',String(security))}</span></td>
                 <td class="latency" data-field={t.latency}>{list?.latency ?? '—'}</td>
@@ -141,6 +147,8 @@ function switchTo(id: string) {
   tbody tr { border-top: 1px solid var(--line); }
   tbody tr:hover { background: var(--hover); }
   @media (min-width:941px) { tbody td { white-space:nowrap; } }
+  .probe small { display:block; color:var(--muted); font:12px/1.4 var(--sans); white-space:normal; overflow-wrap:anywhere; }
+  .probe b { font-weight:500; font-variant-numeric:tabular-nums; }
   .place,.muted { color: var(--muted); }
   .place b { display:inline-grid; width:25px; height:25px; place-items:center; font-weight:400; }
   tbody tr:nth-child(-n+3) .place b { background:var(--tint); color:var(--accent); border-radius:6px; font-weight:500; }
@@ -215,6 +223,9 @@ function switchTo(id: string) {
     .out { gap: 9px; }
     .tier { grid-area: 1 / 5 / 2 / 7; align-self: center; justify-self: end; }
     .uptime { grid-column: 1/-1; }
+    tbody tr td.probe[data-field] { grid-column:1 / -1; flex-direction:row; align-items:center; justify-content:flex-start; gap:9px; }
+    tbody tr td.probe[data-field]::before { margin:0; }
+    .probe span { display:flex; gap:8px; align-items:baseline; }
     .health { justify-content: start; gap: 9px; }
     .health > span:first-child { text-align: left; }
     .ticks { max-width: 200px; flex: 1; gap: 3px; height: 13px; }
@@ -226,7 +237,7 @@ function switchTo(id: string) {
     .health { gap:5px; }
     .identity small { max-width:185px; }
     thead th:nth-child(2),tbody th { width:19%; }
-    .ticks { width:82px; gap:1px; }
+    .ticks { width:65px; gap:1px; }
     .tier span { padding-inline:5px; }
   }
   @media(max-width:940px) {

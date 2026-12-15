@@ -43,6 +43,12 @@ for (const board of data.boards) {
   assert(Array.isArray(board.rows) && board.rows.length>0)
   for(const item of board.rows) {
     const {row,list}=item
+    if (item.probe) {
+      const {agree,total,time}=item.probe
+      assert(Number.isSafeInteger(total) && total>0 && Number.isSafeInteger(agree) && agree>=0 && agree<=total)
+      assert(Number.isFinite(Date.parse(time)))
+      assert.deepEqual(Object.keys(item.probe).sort(),['agree','time','total'])
+    }
     assert.match(row.station_slug,/^[a-zA-Z0-9._-]+$/)
     assert(Number.isInteger(row.sample_size) && row.sample_size>=3)
     assert(Number.isInteger(row.availability_bps) && row.availability_bps>=0 && row.availability_bps<=10000)
